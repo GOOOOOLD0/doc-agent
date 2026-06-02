@@ -1,6 +1,6 @@
 # Doc Agent
 
-AI Doc Agent 是一个本地文档处理工具。给定一个官方 PDF 链接后，它会自动下载文档、解析文本、调用大模型生成结构化 Markdown Wiki 页面。
+Doc Agent 是一个本地文档处理工具。给定一个官方 PDF 链接后，它会自动下载文档、解析文本、调用大模型生成结构化 Markdown Wiki 页面。
 
 该项目可以作为 Hermes agent 的本地工具入口，由 Hermes 调用 `scripts/agent_runner.py` 执行完整处理流程。
 
@@ -22,7 +22,7 @@ OPENAI_MODEL=gpt-4.1-mini
 运行：
 python .\scripts\agent_runner.py --url "<PDF_URL>"
 
-## 输出结果
+## Output
 
 生成结果主要在：
 
