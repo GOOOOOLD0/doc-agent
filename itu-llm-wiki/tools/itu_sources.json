@@ -1,0 +1,40 @@
+{
+  "allowed_domains": [
+    "www.itu.int",
+    "itu.int"
+  ],
+  "default_depth": 1,
+  "default_output_dir": "downloads/itu",
+  "seeds": [
+    {
+      "id": "itu-r-home",
+      "title": "ITU Radiocommunication Sector Home",
+      "url": "https://www.itu.int/en/ITU-R/Pages/default.aspx",
+      "tags": ["itu-r"]
+    },
+    {
+      "id": "itu-r-publications",
+      "title": "ITU-R Publications",
+      "url": "https://www.itu.int/en/publications/ITU-R/Pages/default.aspx",
+      "tags": ["itu-r", "publications"]
+    },
+    {
+      "id": "harmful-interference-rnss",
+      "title": "Harmful interference to RNSS",
+      "url": "https://www.itu.int/harmful-interference-to-rnss/",
+      "tags": ["itu-r", "rnss", "interference"]
+    },
+    {
+      "id": "space-networks-hub",
+      "title": "ITU Space Networks Regulatory Hub",
+      "url": "https://www.itu.int/space-networks-hub/",
+      "tags": ["itu-r", "space-service", "spaceexplorer", "br-ific"]
+    },
+    {
+      "id": "brific-space-services",
+      "title": "BR IFIC Space Services",
+      "url": "https://www.itu.int/en/ITU-R/space/brific/Pages/default.aspx",
+      "tags": ["br-ific", "itu-r", "space-service"]
+    }
+  ]
+}

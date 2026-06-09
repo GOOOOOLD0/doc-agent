@@ -1,0 +1,91 @@
+{
+  "name": "itu_public_file_downloader",
+  "description": "Discover and download public files linked from official ITU webpages. Always run dry-run first for broad pages.",
+  "command": "tools/hermes_itu_download.sh",
+  "inputs": {
+    "seed": {
+      "type": "string",
+      "repeatable": true,
+      "description": "Configured seed id from tools/itu_sources.json."
+    },
+    "url": {
+      "type": "string",
+      "repeatable": true,
+      "description": "Ad hoc official ITU seed URL."
+    },
+    "depth": {
+      "type": "integer",
+      "default": 1
+    },
+    "include_url_prefix": {
+      "type": "string",
+      "repeatable": true
+    },
+    "exclude_url_pattern": {
+      "type": "string",
+      "repeatable": true
+    },
+    "follow_keyword": {
+      "type": "string",
+      "repeatable": true
+    },
+    "max_pages": {
+      "type": "integer",
+      "default": 50
+    },
+    "max_files": {
+      "type": "integer"
+    },
+    "delay": {
+      "type": "number",
+      "default": 0.5
+    },
+    "dry_run": {
+      "type": "boolean",
+      "default": true
+    },
+    "trace_pages": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "outputs": {
+    "dry_run": "JSONL on stdout, one discovered file per line; visited pages on stderr when trace_pages is enabled.",
+    "download": "Downloaded files under downloads/itu/<UTC timestamp>/ and a manifest.jsonl file path printed on stdout."
+  },
+  "post_download": {
+    "command": "tools/hermes_itu_process_manifest.sh",
+    "required_input": "downloads/itu/<UTC timestamp>/manifest.jsonl",
+    "optional_flags": {
+      "create_raw_pages": "--create-raw-pages",
+      "no_write_parsed": "--no-write-parsed",
+      "include_path_pattern": "--include-path-pattern",
+      "exclude_path_pattern": "--exclude-path-pattern"
+    },
+    "outputs": {
+      "extract_only": "Extracted text files under downloads/itu/<UTC timestamp>/extracted/ when supported, parsed Markdown under downloads/itu/<UTC timestamp>/parsed/, plus ingest-report.jsonl.",
+      "create_raw_pages": "Creates conservative raw/*.md pages with source metadata, candidate references, involved entities, possible impact placeholders, verification questions, and updates index.md and log.md."
+    },
+    "filtering": "Use --include-path-pattern and --exclude-path-pattern to select a subset of manifest items before processing, for example --include-path-pattern MSW-E --exclude-path-pattern PDF for English Word files.",
+    "boundary": "Records provenance, extractive observations, and rule-based candidates only; concept/entity synthesis belongs to a later analysis pass."
+  },
+  "safety": {
+    "required_for_broad_pages": [
+      "dry_run",
+      "trace_pages",
+      "max_pages",
+      "max_files"
+    ],
+    "recommended_scope_controls": [
+      "include_url_prefix",
+      "follow_keyword",
+      "exclude_url_pattern"
+    ],
+    "do_not_use_for": [
+      "credentialed resources",
+      "subscription-only resources",
+      "login-required pages",
+      "unbounded whole-domain crawls"
+    ]
+  }
+}
