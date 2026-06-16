@@ -1,0 +1,488 @@
+{
+  "allowed_domains": [
+    "www.itu.int",
+    "itu.int"
+  ],
+  "default_depth": 1,
+  "default_output_dir": "downloads/itu",
+  "seeds": [
+    {
+      "id": "itu-r-home",
+      "title": "ITU Radiocommunication Sector Home",
+      "url": "https://www.itu.int/en/ITU-R/Pages/default.aspx",
+      "tags": ["itu-r", "tracking"],
+      "enabled_by_default": true,
+      "default_depth": 2,
+      "max_pages": 80,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-R/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "ControlMode=",
+        "DisplayMode=",
+        "https://www\\.itu\\.int/pub/publications\\.aspx",
+        "https://www\\.itu\\.int/pub/.*/publications\\.aspx"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-r-publications",
+      "title": "ITU-R Publications",
+      "url": "https://www.itu.int/en/publications/ITU-R/Pages/default.aspx",
+      "tags": ["itu-r", "publications", "tracking"],
+      "enabled_by_default": true,
+      "default_depth": 3,
+      "max_pages": 120,
+      "max_files": 500,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/publications/ITU-R/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "parent=R-RES-R\\.",
+        "parent=R-REP-[A-Z]+\\."
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "harmful-interference-rnss",
+      "title": "Harmful interference to RNSS",
+      "url": "https://www.itu.int/harmful-interference-to-rnss/",
+      "tags": ["itu-r", "rnss", "interference", "tracking"],
+      "enabled_by_default": true,
+      "default_depth": 1,
+      "max_pages": 30,
+      "max_files": 100,
+      "include_url_prefixes": [
+        "https://www.itu.int/harmful-interference-to-rnss/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "space-networks-hub",
+      "title": "ITU Space Networks Regulatory Hub",
+      "url": "https://www.itu.int/space-networks-hub/",
+      "tags": ["itu-r", "space-service", "spaceexplorer", "br-ific", "tracking"],
+      "enabled_by_default": true,
+      "default_depth": 2,
+      "max_pages": 80,
+      "max_files": 200,
+      "include_url_prefixes": [
+        "https://www.itu.int/space-networks-hub/",
+        "https://www.itu.int/en/ITU-R/space/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "ControlMode=",
+        "DisplayMode=",
+        "https://www\\.itu\\.int/pub/publications\\.aspx",
+        "https://www\\.itu\\.int/pub/.*/publications\\.aspx"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "brific-space-services",
+      "title": "BR IFIC Space Services",
+      "url": "https://www.itu.int/en/ITU-R/space/brific/Pages/default.aspx",
+      "tags": ["br-ific", "itu-r", "space-service", "tracking"],
+      "enabled_by_default": true,
+      "default_depth": 2,
+      "max_pages": 60,
+      "max_files": 200,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-R/space/brific/",
+        "https://www.itu.int/en/ITU-R/space/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": ["/_layouts/"],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-events",
+      "title": "ITU Events",
+      "url": "https://www.itu.int/en/events/Pages/default.aspx",
+      "tags": ["itu", "events", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 2,
+      "max_pages": 80,
+      "max_files": 150,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/events/",
+        "https://www.itu.int/hub/events/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "/login",
+        "/account",
+        "/Pages/TBC",
+        "/Pages/itu\\.int/net4/"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-r-software-publications",
+      "title": "ITU-R Software Publications",
+      "url": "https://www.itu.int/pub/R-SOFT/en",
+      "tags": ["itu-r", "publications", "software", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 80,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/pub/R-SOFT",
+        "https://www.itu.int/en/publications/ITU-R/Pages/R-SOFT",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": ["/_layouts/"],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-r-space",
+      "title": "ITU-R Space Services",
+      "url": "https://www.itu.int/en/ITU-R/space/Pages/default.aspx",
+      "tags": ["itu-r", "space-service", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 120,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-R/space/",
+        "https://www.itu.int/space-networks-hub/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "ControlMode=",
+        "DisplayMode=",
+        "https://www\\.itu\\.int/pub/publications\\.aspx",
+        "https://www\\.itu\\.int/pub/.*/publications\\.aspx"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-r-terrestrial",
+      "title": "ITU-R Terrestrial Services",
+      "url": "https://www.itu.int/en/ITU-R/terrestrial/Pages/default.aspx",
+      "tags": ["itu-r", "terrestrial", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 120,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-R/terrestrial/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "ControlMode=",
+        "DisplayMode=",
+        "https://www\\.itu\\.int/pub/publications\\.aspx",
+        "https://www\\.itu\\.int/pub/.*/publications\\.aspx"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-r-study-groups",
+      "title": "ITU-R Study Groups",
+      "url": "https://www.itu.int/en/ITU-R/study-groups/Pages/default.aspx",
+      "tags": ["itu-r", "study-groups", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 120,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-R/study-groups/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "ControlMode=",
+        "DisplayMode=",
+        "https://www\\.itu\\.int/pub/publications\\.aspx",
+        "https://www\\.itu\\.int/pub/.*/publications\\.aspx"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-d-regional-presence",
+      "title": "ITU-D Regional Presence",
+      "url": "https://www.itu.int/en/ITU-D/Pages/Regional-Presence.aspx",
+      "tags": ["itu-d", "regional-presence", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 2,
+      "max_pages": 80,
+      "max_files": 150,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-D/",
+        "https://www.itu.int/hub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "/login",
+        "/account"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-t-home",
+      "title": "ITU Telecommunication Standardization Sector Home",
+      "url": "https://www.itu.int/en/ITU-T/Pages/default.aspx",
+      "tags": ["itu-t", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 150,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-T/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": ["/_layouts/", "/login", "/account"],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-t-publications",
+      "title": "ITU-T Publications",
+      "url": "https://www.itu.int/en/ITU-T/publications/Pages/default.aspx",
+      "tags": ["itu-t", "publications", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 150,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-T/publications/",
+        "https://www.itu.int/en/ITU-T/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": ["/_layouts/", "/login", "/account"],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-t-resources",
+      "title": "ITU-T Resources",
+      "url": "https://www.itu.int/en/ITU-T/info/Pages/resources.aspx",
+      "tags": ["itu-t", "resources", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 2,
+      "max_pages": 100,
+      "max_files": 200,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-T/info/",
+        "https://www.itu.int/en/ITU-T/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": ["/_layouts/", "/login", "/account"],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-t-study-groups-2025-2028",
+      "title": "ITU-T Study Groups 2025-2028",
+      "url": "https://www.itu.int/en/ITU-T/studygroups/2025-2028/Pages/default.aspx",
+      "tags": ["itu-t", "study-groups", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 150,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-T/studygroups/2025-2028/",
+        "https://www.itu.int/en/ITU-T/",
+        "https://www.itu.int/rec/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": ["/_layouts/", "/login", "/account"],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-d-home",
+      "title": "ITU Telecommunication Development Sector Home",
+      "url": "https://www.itu.int/en/ITU-D/Pages/default.aspx",
+      "tags": ["itu-d", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 150,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-D/",
+        "https://www.itu.int/hub/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/_layouts/",
+        "/login",
+        "/account",
+        "/Pages/TBC",
+        "/hub/news/",
+        "/hub/membership/",
+        "/hub/pubs/",
+        "/hub/publication/",
+        "/hub/category/",
+        "/hub/tag/",
+        "YearInReview",
+        "TIES_Protected",
+        "WTDC17",
+        "WTDC-1994",
+        "WTDC-1998",
+        "WTDC-2002",
+        "WTDC-2006",
+        "WTDC-2010",
+        "WTDC-2014",
+        "Privacy-Notice"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-d-publications",
+      "title": "ITU-D Publications",
+      "url": "https://www.itu.int/en/ITU-D/Pages/itu-d-publications.aspx",
+      "tags": ["itu-d", "publications", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 150,
+      "max_files": 300,
+      "include_url_prefixes": [
+        "https://www.itu.int/en/ITU-D/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": ["/_layouts/", "/login", "/account"],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-news-hub",
+      "title": "ITU News Hub",
+      "url": "https://www.itu.int/hub/news/",
+      "tags": ["itu", "news", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 2,
+      "max_pages": 120,
+      "max_files": 200,
+      "include_url_prefixes": [
+        "https://www.itu.int/hub/news/",
+        "https://www.itu.int/hub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/login",
+        "/account",
+        "/hub/pubs/",
+        "/hub/publication/",
+        "/hub/membership/",
+        "/hub/events/",
+        "/hub/category/",
+        "/hub/tag/",
+        "/hub/shopping-cart",
+        "post_type=publication"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    },
+    {
+      "id": "itu-publications-hub",
+      "title": "ITU Publications Hub",
+      "url": "https://www.itu.int/hub/pubs/",
+      "tags": ["itu", "publications", "tracking"],
+      "enabled_by_default": false,
+      "default_depth": 3,
+      "max_pages": 150,
+      "max_files": 400,
+      "include_url_prefixes": [
+        "https://www.itu.int/hub/pubs/",
+        "https://www.itu.int/hub/",
+        "https://www.itu.int/pub/",
+        "https://www.itu.int/dms_pub",
+        "https://www.itu.int/dms_pubrec"
+      ],
+      "exclude_url_patterns": [
+        "/login",
+        "/account",
+        "/hub/news/",
+        "/hub/membership/",
+        "/hub/events/",
+        "/hub/category/",
+        "/hub/tag/",
+        "/hub/shopping-cart",
+        "/hub/[0-9]{4}/",
+        "post_type=post",
+        "https://www\\.itu\\.int/pub/R-REC",
+        "https://www\\.itu\\.int/rec/"
+      ],
+      "language_codes": ["C", "E"],
+      "keep_unlabeled_files": true,
+      "prefer_word_over_pdf": true
+    }
+  ]
+}

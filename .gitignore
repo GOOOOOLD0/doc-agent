@@ -1,0 +1,12 @@
+.DS_Store
+tmp/
+doc-agent2-main/
+logs/
+work/
+
+# 下载原件和抽取产物只保留在本地。
+downloads/itu/*
+!downloads/itu/.gitkeep
+
+__pycache__/
+*.pyc

@@ -1,0 +1,989 @@
+# Wiki 索引
+
+> ITU 卫星网络与无线电通信监管知识库。
+> 本页是内容目录；查询或更新 wiki 时应先查看这里。
+> Last updated: 2026-06-16 | Total pages: 972
+
+## 二级索引
+
+- [[indexes/index]] - 自动生成的二级索引总入口。
+- [[indexes/by-sector]] - 按 ITU-R、ITU-T、ITU-D 等来源部门浏览；RNSS 归入 ITU-R。
+- [[indexes/by-file-type]] - 按 PDF、DOCX、XLSX 等文件类型浏览。
+- [[indexes/by-year]] - 按可识别的发布日期年份浏览。
+- [[indexes/by-tag]] - 按 raw 页面标签浏览；可用 `rnss` 标签单独查看 RNSS 专题。
+- [[indexes/recent]] - 最近发布或最近更新的来源。
+
+## 原始来源
+
+- [[raw/space-networks-regulatory-hub]] - ITU Space Networks Regulatory Hub 官方页面，集中列出空间网络监管信息、工具和报告
+- [[raw/brific-space-services]] - BR IFIC Space Services 官方页面，记录空间业务频率 allotments 和 assignments 相关发布入口
+- [[raw/r-rec-bo-1504-1-202603-i-msw-e]] - ITU-R BO.1504-1，BSS (sound) spectrum/orbit resource 高效利用指南
+- [[raw/r-rec-bo-789-3-202603-i-msw-e]] - ITU-R BO.789-3，BSS/BS (sound) 数字声音广播系统技术和操作特性
+- [[raw/r-rec-m-2174-0-202604-i-msw-e]] - ITU-R M.2174-0，IMT-2020 地面基站 unwanted emission characteristics；当前 raw only
+- [[raw/r-rec-m-2175-0-202604-i-msw-e]] - ITU-R M.2175-0，IMT-2020 移动台 unwanted emission characteristics；当前 raw only
+- [[raw/r-rec-m-585-10-202604-i-msw-e]] - ITU-R M.585-10，maritime mobile service identities 分配与使用；当前 raw only
+- [[raw/r-hdb-45-2026-msw-e]] - 已下载 ITU 来源文件：R-HDB-45-2026-MSW-E
+- [[raw/r-rep-rs-2566-2026-msw-e]] - 已下载 ITU 来源文件：R-REP-RS.2566-2026-MSW-E
+- [[raw/r-rep-ra-2126-2-2026-msw-e]] - 已下载 ITU 来源文件：R-REP-RA.2126-2-2026-MSW-E
+- [[raw/r-rep-ra-2567-2026-msw-e]] - 已下载 ITU 来源文件：R-REP-RA.2567-2026-MSW-E
+- [[raw/r-rep-rs-2313-1-2026-msw-e]] - 已下载 ITU 来源文件：R-REP-RS.2313-1-2026-MSW-E
+- [[raw/handbook-on-radio-astronomy]] - 已下载 ITU 来源文件：Handbook on Radio Astronomy
+- [[raw/report-itu-r-sa-2425]] - 已下载 ITU 来源文件：Report ITU-R SA.2425​
+- [[raw/report-itu-r-sa-2426]] - 已下载 ITU 来源文件：Report ITU-R-SA.2426
+- [[raw/report-on-the-implementation-of-the-strategic-plan-and-the-activities-of-the-union-2022-2026]] - 已下载 ITU 来源文件：Report on the implementation of the Strategic plan and the activities of the Union, 2022 - 2026
+- [[raw/presentation-on-how-to-prepare-and-submit-an-api]] - 已下载 ITU 来源文件：​Presentation on how to prepare and submit an API
+- [[raw/presentation-on-how-to-capture-diagrams-in-gims-format]] - 已下载 ITU 来源文件：Presentation on how to capture diagrams in GIMs format​
+- [[raw/itu-r-cr-303-letter-related-to-amateur-satellite-service]] - 已下载 ITU 来源文件：ITU-R CR/303 letter related to Amateur-satellite service
+- [[raw/cr-420-application-of-no-9-3-of-the-radio-regulations-in-the-bands-2-025-2-110-mhz-earth-to-space-and-2-200-2-290-mhz-space-to-earth]] - 已下载 ITU 来源文件：CR/420 - Application of No. 9.3 of the Radio Regulations in the bands 2 025-2 110 MHz (Earth-to-space) and 2 200-2 290 MHz (space-to-Earth)​
+- [[raw/guideline-of-the-conversion-from-api-to-notification]] - 已下载 ITU 来源文件：Guideline of the conversion from API to Notification​
+- [[raw/guidance-on-space-object-registration-and-frequency-management-for-small-and-very-small-satellites]] - 已下载 ITU 来源文件：Guidance on space object registration and frequency management for small and very small satellites
+- [[raw/submission-of-inter-satellite-links]] - 已下载 ITU 来源文件：Submission of inter-satellite links
+- [[raw/more]] - 已下载 ITU 来源文件：More​​……
+- [[raw/guideline-of-capturing-diagrams-and-attachments-for-non-gso]] - 已下载 ITU 来源文件：Guideline of capturing diagrams and attachments for non-GSO
+- [[raw/guideline-of-capturing-orbital-information]] - 已下载 ITU 来源文件：​Guideline of capturing orbital information
+- [[raw/guideline-of-capturing-information-relating-to-beam-orbit-links]] - 已下载 ITU 来源文件：Guideline of​ capturing information relating to beam/orbit links​​
+- [[raw/more-31c6d62f]] - 已下载 ITU 来源文件：More……​
+- [[raw/report-itu-r-sa-2312-characteristics-definitions-and-spectrum-requirements-of-nanosatellites-and-picosatellites-as-well-as-systems-composed-of-such-satellites]] - 已下载 ITU 来源文件：Report ITU-R SA.2312 Characteristics, definitions and spectrum requirements of nanosatellites and picosatellites, as well as systems composed of such satellites
+- [[raw/report-itu-r-sa-2348-current-practice-and-procedures-for-notifying-space-networks-currently-applicable-to-nanosatellites-and-picosatellites]] - 已下载 ITU 来源文件：Report ITU-R SA.2348 Current practice and procedures for notifying space networks currently applicable to nanosatellites and picosatellites
+- [[raw/resolution-itu-r-68-2015-improving-the-dissemination-of-knowledge-concerning-the-applicable-regulatory-procedures-for-small-satellites-including-nanosatellites-and-picosatellites]] - 已下载 ITU 来源文件：RESOLUTION ITU-R 68 (2015) Improving the dissemination of knowledge concerning the applicable regulatory procedures for small satellites, including nanosatellites and picosatellites
+- [[raw/itu-source]] - 已下载 ITU 来源文件：​
+- [[raw/table]] - 已下载 ITU 来源文件：table
+- [[raw/four-stages]] - 已下载 ITU 来源文件：four stages
+- [[raw/resolution-35-rev-wrc-23]] - 已下载 ITU 来源文件：Resolution 35 (REV. WRC-23)
+- [[raw/guide-to-submit-res-35-information]] - 已下载 ITU 来源文件：Guide to submit RES 35 information
+- [[raw/guide-to-create-a-res-35-xml-file]] - 已下载 ITU 来源文件：Guide to create a RES 35 XML file
+- [[raw/resolution-8-wrc-23]] - 已下载 ITU 来源文件：​​​​​​​​​​Resolution 8 (WRC-23)​
+- [[raw/guide-to-submit-res-8-information]] - 已下载 ITU 来源文件：Guide to submit RES 8 information
+- [[raw/guide-to-create-a-res-8-xml-file]] - 已下载 ITU 来源文件：Guide to create a RES 8​ XML file
+- [[raw/excel-template-for-reporting-discontinuation-of-use]] - 已下载 ITU 来源文件：Excel template for reporting discontinuation of use
+- [[raw/resolution-32-wrc-19-regulatory-procedures-for-frequency-assignments-to-non-geostationary-satellite-networks-or-systems-identified-as-short-duration-mission-not-subject-to-the-application-of-section-ii-of-article-9]] - 已下载 ITU 来源文件：RESOLUTION 32 (WRC-19) Regulatory procedures for frequency assignments to non-geostationary-satellite networks or systems identified as short-duration mission not subject to the application of Section II of Article 9
+- [[raw/presentation-on-non-gso-satellite-networks-identified-as-short-duration-mission]] - 已下载 ITU 来源文件：Presentation on non-GSO satellite networks identified as short-duration mission
+- [[raw/table-6]] - 已下载 ITU 来源文件：Table 6
+- [[raw/excel-template-for-submitting-distances-to-the-apogee-and-perigee]] - 已下载 ITU 来源文件：Excel template for submitting distances to the apogee and perigee
+- [[raw/active-and-passive-space-sensors]] - 已下载 ITU 来源文件：Active and passive space sensors
+- [[raw/detailed-g-uideline-of-the-conversion-of-service-areas-from-the-notice-database-to-the-diagram-databa-se-via-gims]] - 已下载 ITU 来源文件：Detailed g​uideline of the conversion of service areas from the notice database to the diagram databa​se via GIMS
+- [[raw/introduction-scenario-example]] - 已下载 ITU 来源文件：Introduction Scenario Example
+- [[raw/https-www-itu-int-en-itu-r-space-preface-preface-e-pdf]] - 已下载 ITU 来源文件：https://www.itu.int/en/ITU-R/space/Preface/preface_e.pdf
+- [[raw/radio-as-tronomy-ser-vice-frequency-allocations-table]] - 已下载 ITU 来源文件：Radio as​tronomy ser​vice frequency allocations table​
+- [[raw/questions-answers-about-sirrs]] - 已下载 ITU 来源文件：Questions & Answers about SIRRS
+- [[raw/quick-guide-for-submitting-a-report-and-response-using-sirrs]] - 已下载 ITU 来源文件：Quick Guide for Submitting a Report and Response using SIRRS
+- [[raw/regulatory-procedures-for-satellite-networks-not-subject-to-coordination]] - 已下载 ITU 来源文件：Regulatory procedures for satellite networks not subject to coordination
+- [[raw/submission-of-api]] - 已下载 ITU 来源文件：Submission of API​
+- [[raw/submission-of-coordination-requests]] - 已下载 ITU 来源文件：Submission of coordination requests
+- [[raw/capture-and-validation-coordination-requests]] - 已下载 ITU 来源文件：Capture and validation - coordination requests
+- [[raw/graphical-interface-management-system]] - 已下载 ITU 来源文件：Graphical Interface Management System
+- [[raw/br-space-software-and-database-v9-1-cr-493]] - 已下载 ITU 来源文件：BR Space software and database V9.1 (CR/493)
+- [[raw/r-rec-rs-2106-0-201707-i-msw-c]] - 已下载 ITU 来源文件：R-REC-RS.2106-0-201707-I-MSW-C
+- [[raw/r-rec-rs-2106-0-201707-i-msw-e]] - 已下载 ITU 来源文件：R-REC-RS.2106-0-201707-I-MSW-E
+- [[raw/new-status-in-e-submission-published-in-br-ific]] - 已下载 ITU 来源文件：New status in e-Submission - “Published in BR IFIC”
+- [[raw/br-ific-2968]] - 已下载 ITU 来源文件：BR IFIC 2968
+- [[raw/exercise-e-submission]] - 已下载 ITU 来源文件：Exercise: e-Submission
+- [[raw/e-submission-of-satellite-network-filings]] - 已下载 ITU 来源文件：e-Submission of satellite network filings
+- [[raw/coordination-requests-examination-gibc-pfd]] - 已下载 ITU 来源文件：Coordination requests examination (GIBC/PFD)
+- [[raw/coordination-between-geostationary-satellite-networks]] - 已下载 ITU 来源文件：Coordination between geostationary satellite networks
+- [[raw/ap8-exercise-files]] - 已下载 ITU 来源文件：AP8 exercise files
+- [[raw/carrier-to-interference-c-i-ratio-gso-vs-gso-calculations-basics]] - 已下载 ITU 来源文件：Carrier to Interference (C /I ratio) GSO vs GSO calculations basics
+- [[raw/introduction-to-coordination-identification-under-nos-9-11a-9-21-and-9-11-through-gibc-frequency-overlap-program]] - 已下载 ITU 来源文件：Introduction to coordination identification under Nos. 9.11A, 9.21 and 9.11 through GIBC frequency overlap program
+- [[raw/broadcasting-satellite-service-and-associated-feeder-link-plan-list]] - 已下载 ITU 来源文件：Broadcasting-satellite service and associated feeder-link Plan/List
+- [[raw/ap30-30a-submissions-and-publications]] - 已下载 ITU 来源文件：AP30/30A submissions and publications
+- [[raw/examination-of-results-of-ap30-30a]] - 已下载 ITU 来源文件：Examination of results of AP30/30A
+- [[raw/implementation-of-resolution-559-wrc-19]] - 已下载 ITU 来源文件：Implementation of Resolution 559 (WRC-19)
+- [[raw/ap30b-submissions-and-publications]] - 已下载 ITU 来源文件：AP30B submissions and publications
+- [[raw/ap30b-examinations]] - 已下载 ITU 来源文件：AP30B examinations
+- [[raw/wrc-19-decisions-concerning-ap30b]] - 已下载 ITU 来源文件：WRC-19 decisions concerning AP30B
+- [[raw/e-submission-of-satellite-network-filings-660fc886]] - 已下载 ITU 来源文件：e-Submission of satellite network filings
+- [[raw/coordination-of-earth-stations-appendix-7]] - 已下载 ITU 来源文件：Coordination of earth stations (Appendix 7)
+- [[raw/exercise-on-coordination-and-notification-of-earth-stations]] - 已下载 ITU 来源文件：Exercise on coordination and notification of earth stations
+- [[raw/non-geostationary-satellite-systems-and-networks]] - 已下载 ITU 来源文件：Non-geostationary satellite systems and networks
+- [[raw/submission-of-coordination-requests-08bd44cf]] - 已下载 ITU 来源文件：Submission of Coordination Requests
+- [[raw/e-communication]] - 已下载 ITU 来源文件：e-Communication
+- [[raw/notification-and-recording-of-frequency-assignments]] - 已下载 ITU 来源文件：Notification and recording of frequency assignments
+- [[raw/bringing-into-use-of-gso-and-ngso-satellite-networks]] - 已下载 ITU 来源文件：Bringing into use of GSO and NGSO satellite networks
+- [[raw/br-space-services-data-online-exploration]] - 已下载 ITU 来源文件：BR space services data online exploration
+- [[raw/commenting-on-special-sections]] - 已下载 ITU 来源文件：Commenting on Special Sections
+- [[raw/commenting-on-special-sections-api]] - 已下载 ITU 来源文件：Commenting on Special Sections API
+- [[raw/commenting-on-cr-c-special-sections]] - 已下载 ITU 来源文件：Commenting on CR/C Special Sections
+- [[raw/commenting-on-special-sections-of-ap30-30a-30b]] - 已下载 ITU 来源文件：Commenting on Special Sections of AP30/30A/30B
+- [[raw/technical-and-regulatory-assistance-by-the-bureau]] - 已下载 ITU 来源文件：Technical and regulatory assistance by the Bureau
+- [[raw/administrative-due-diligence-resolution-49]] - 已下载 ITU 来源文件：Administrative due diligence: Resolution 49
+- [[raw/improvements-in-ngso-orbital-information-support]] - 已下载 ITU 来源文件：Improvements in NGSO orbital information support
+- [[raw/bela-rus]] - 已下载 ITU 来源文件：Bela​rus
+- [[raw/brazil]] - 已下载 ITU 来源文件：Brazil
+- [[raw/china]] - 已下载 ITU 来源文件：China
+- [[raw/germany]] - 已下载 ITU 来源文件：Germany​
+- [[raw/republic-of-korea]] - 已下载 ITU 来源文件：Republic of Korea ​
+- [[raw/qatar]] - 已下载 ITU 来源文件：Qatar ​
+- [[raw/gree-ce]] - 已下载 ITU 来源文件：Gree ce ​
+- [[raw/sultanate-of-oman]] - 已下载 ITU 来源文件：Sultanate of Oman​
+- [[raw/pakistan]] - 已下载 ITU 来源文件：Pakistan​
+- [[raw/vietnam]] - 已下载 ITU 来源文件：Vietnam​
+- [[raw/release-notes-user-guides]] - 已下载 ITU 来源文件：Release Notes (User Guides)
+- [[raw/release-note-v3]] - 已下载 ITU 来源文件：Release_Note_v3
+- [[raw/resolution-907-rev-wrc-15]] - 已下载 ITU 来源文件：Resolution 907 (rev WRC-15)
+- [[raw/user-guides]] - 已下载 ITU 来源文件：User Guides
+- [[raw/presentation-material-at-wrs-22-space-workshops-25-10-2022]] - 已下载 ITU 来源文件：Presentation material at WRS-22 Space Workshops (25.10.2022)
+- [[raw/presentation-material-at-wrs-22-space-workshops-25-10-2022-96e85a80]] - 已下载 ITU 来源文件：Presentation material at WRS-22 Space Workshops (25.10.2022)
+- [[raw/10-users-support]] - 已下载 ITU 来源文件：​ 10. Users Support
+- [[raw/1-gener-al-pr-ocedure-to-sub-mit-filings]] - 已下载 ITU 来源文件：1. Gener al pr ocedure to sub mit filings​​
+- [[raw/quick-start-guide]] - 已下载 ITU 来源文件：Quick Start Guide
+- [[raw/2-applicable-provisions]] - 已下载 ITU 来源文件：2. Applicable provisions
+- [[raw/general-information]] - 已下载 ITU 来源文件：General Information
+- [[raw/3-how-to-upload-and-validate-filings]] - 已下载 ITU 来源文件：3. How to upload and validate filings
+- [[raw/how-to-log-in-out]] - 已下载 ITU 来源文件：How to log in/out
+- [[raw/4-how-administrations-receive-submissions-and-submit-to-the-br]] - 已下载 ITU 来源文件：4. How Administrations receive submissions and submit to the BR
+- [[raw/guide-on-user-s-account-management]] - 已下载 ITU 来源文件：Guide on User's Account Management​
+- [[raw/user-guide-for-user-management]] - 已下载 ITU 来源文件：USER GUIDE for User Management
+- [[raw/5-after-submission]] - 已下载 ITU 来源文件：5. After submission
+- [[raw/6-how-to-add-modify-or-remove-attached-documents-after-validation]] - 已下载 ITU 来源文件：​ ​ 6. How to add, modify or remove attached documents after validation
+- [[raw/7-acknowledgements-and-timestamp]] - 已下载 ITU 来源文件：7. Acknowledgements and timestamp
+- [[raw/8-withdrawal]] - 已下载 ITU 来源文件：​ 8. Withdrawal
+- [[raw/9-other-main-functions]] - 已下载 ITU 来源文件：​ 9. Other main functions
+- [[raw/user-m-anual-for-submitting-filings]] - 已下载 ITU 来源文件：User M​anual for submitting filings
+- [[raw/5-user-manualforsubmitfilingsv1-old]] - 已下载 ITU 来源文件：5_USER_MANUALforSubmitFilingsV1_old
+- [[raw/resolution-908-rev-wrc-15]] - 已下载 ITU 来源文件：Resolution 908 (Rev.WRC-15)
+- [[raw/res-908-rev-wrc-15]] - 已下载 ITU 来源文件：Res.908 (rev. WRC-15)
+- [[raw/user-manual-was-updated-12-11-2020]] - 已下载 ITU 来源文件：User Manual was updated (12.11.2020)
+- [[raw/small-satellites]] - 已下载 ITU 来源文件：Small Satellites
+- [[raw/radiomonitoring]] - 已下载 ITU 来源文件：Radiomonitoring
+- [[raw/non-planned-services]] - 已下载 ITU 来源文件：Non-planned Services
+- [[raw/ap30b-reference-situation]] - 已下载 ITU 来源文件：AP30B_Reference_situation
+- [[raw/ap30b-reference-situation-2015may]] - 已下载 ITU 来源文件：AP30B_reference-situation_2015MAY
+- [[raw/screens]] - 已下载 ITU 来源文件：Screens
+- [[raw/9-ap30-30a-30b-comments-on-special-sections]] - 已下载 ITU 来源文件：9. AP30/30A/30B Comments on Special Sections
+- [[raw/3-ap30-30a-technical-examination]] - 已下载 ITU 来源文件：3. AP30/30A Technical Examination
+- [[raw/7-ap30b-technical-examination-exercise]] - 已下载 ITU 来源文件：7. AP30B Technical Examination Exercise
+- [[raw/8-ap30b-exercise-to-analyze-gibc-results]] - 已下载 ITU 来源文件：8. AP30B Exercise to Analyze GIBC results
+- [[raw/1-ap30-30a-regulation]] - 已下载 ITU 来源文件：1. AP30/30A Regulation
+- [[raw/10-ap30-30a-spacecom]] - 已下载 ITU 来源文件：10. AP30/30A SpaceCom
+- [[raw/5-ap30b-regulation]] - 已下载 ITU 来源文件：5. AP30B Regulation
+- [[raw/13-ap30-30a-30b-exercise-on-res49]] - 已下载 ITU 来源文件：13. AP30/30A/30B Exercise on RES49
+- [[raw/11-ap30-30a-30b-web-and-br-ific]] - 已下载 ITU 来源文件：11. AP30/30A/30B Web and BR IFIC
+- [[raw/2-ap30-30a-submission-exercise]] - 已下载 ITU 来源文件：2. AP30/30A Submission Exercise
+- [[raw/4-ap30-30a-exercise-on-sps-reports]] - 已下载 ITU 来源文件：4. AP30/30A Exercise on SPS_REPORTs
+- [[raw/6-ap30b-submission-exercise]] - 已下载 ITU 来源文件：6. AP30B Submission Exercise
+- [[raw/12-ap30-30a-30b-exercise-on-br-ific]] - 已下载 ITU 来源文件：12. AP30/30A/30B Exercise on BR IFIC
+- [[raw/0-introduction]] - 已下载 ITU 来源文件：0. Introduction
+- [[raw/7-ap30-30a-30b-comments-on-special-sections]] - 已下载 ITU 来源文件：7. AP30/30A/30B Comments on Special Sections
+- [[raw/3-ap30-30a-technical-examination-a19ced6f]] - 已下载 ITU 来源文件：3. AP30/30A Technical Examination
+- [[raw/4-ap30-30a-exercise-on-sps-reports-4d89bdd5]] - 已下载 ITU 来源文件：4. AP30/30A Exercise on SPS_REPORTs
+- [[raw/1-ap30-30a-regulation-93b480db]] - 已下载 ITU 来源文件：1. AP30/30A Regulation
+- [[raw/8-ap30-30a-spacecom]] - 已下载 ITU 来源文件：8. AP30/30A SpaceCom
+- [[raw/5-ap30b-regulation-a47c9413]] - 已下载 ITU 来源文件：5. AP30B Regulation
+- [[raw/br-seminar-powerpoint-presentation]] - 已下载 ITU 来源文件：BR Seminar PowerPoint Presentation
+- [[raw/10-ap30-30a-30b-when-br-ific-is-issued]] - 已下载 ITU 来源文件：10. AP30/30A/30B when BR IFIC is issued
+- [[raw/ws-a3030a30b-web-brific-av]] - 已下载 ITU 来源文件：WS_A3030A30B_Web_BRIFIC_AV
+- [[raw/2-ap30-30a-submission-exercise-3387c194]] - 已下载 ITU 来源文件：2. AP30/30A Submission Exercise
+- [[raw/gibc-ap30b]] - 已下载 ITU 来源文件：GIBC AP30B
+- [[raw/ap30b-submission-exercise]] - 已下载 ITU 来源文件：AP30B Submission Exercise
+- [[raw/0-introduction-5ca6bd89]] - 已下载 ITU 来源文件：0. Introduction
+- [[raw/9-1-ap30-30a-30b-administrative-due-diligence-res49]] - 已下载 ITU 来源文件：9.1. AP30/30A/30B Administrative Due Diligence (RES49)
+- [[raw/2-ap30-30a-technical-examination]] - 已下载 ITU 来源文件：2. AP30/30A Technical Examination
+- [[raw/5-ap30-30a-30b-comments-on-special-sections]] - 已下载 ITU 来源文件：5. AP30/30A/30B Comments on Special Sections
+- [[raw/6-ap30-30a-spacecom]] - 已下载 ITU 来源文件：6. AP30/30A SpaceCom
+- [[raw/1-ap30-30a-submission-exercise]] - 已下载 ITU 来源文件：1. AP30/30A Submission Exercise
+- [[raw/3-ap30-30a-exercise-on-sps-reports]] - 已下载 ITU 来源文件：3. AP30/30A Exercise on SPS_REPORTs
+- [[raw/7-ap30-30a-30b-web-and-br-ific]] - 已下载 ITU 来源文件：7. AP30/30A/30B Web and BR IFIC
+- [[raw/ap30b-exercise-on-technical-examination-gibc]] - 已下载 ITU 来源文件：AP30B Exercise on technical examination / GIBC
+- [[raw/9-2-ap30-30a-30b-exercise-on-new-res49]] - 已下载 ITU 来源文件：9.2. AP30/30A/30B Exercise on new RES49
+- [[raw/9-3-ap30-30a-30b-exercise-to-modify-a-res49]] - 已下载 ITU 来源文件：9.3. AP30/30A/30B Exercise to modify a RES49
+- [[raw/8-ap30-30a-30b-when-br-ific-is-issued]] - 已下载 ITU 来源文件：8. AP30/30A/30B when BR IFIC is issued
+- [[raw/0-introduction-to-workshop]] - 已下载 ITU 来源文件：0. Introduction to Workshop
+- [[raw/0-introduction-to-bss-and-fss-plans]] - 已下载 ITU 来源文件：0. Introduction to BSS and FSS Plans
+- [[raw/1-summary-of-wrc-15-decisions-on-plans]] - 已下载 ITU 来源文件：1. Summary of WRC-15 decisions on Plans
+- [[raw/2-ap30-30a-submission-exercise-eb6c6f39]] - 已下载 ITU 来源文件：2. AP30/30A Submission Exercise
+- [[raw/3-ap30b-submission-exercise]] - 已下载 ITU 来源文件：3. AP30B Submission Exercise
+- [[raw/ap30-30a-analysis-of-technical-examination-results]] - 已下载 ITU 来源文件：AP30/30A Analysis of Technical Examination results
+- [[raw/5-ap30b-analysis-of-technical-examination-results]] - 已下载 ITU 来源文件：5. AP30B Analysis of Technical Examination results
+- [[raw/6-1-ap30-30a-30b-commenting-procedure-for-plans]] - 已下载 ITU 来源文件：6.1 AP30/30A/30B Commenting procedure for Plans
+- [[raw/6-2-ap30-30a-exercise-on-spacecom]] - 已下载 ITU 来源文件：6.2 AP30/30A Exercise on SpaceCom
+- [[raw/0-introduction-to-bss-and-fss-plans-ccc02ea3]] - 已下载 ITU 来源文件：0. Introduction to BSS and FSS Plans
+- [[raw/1-plan-and-list-procedure]] - 已下载 ITU 来源文件：1. Plan and List Procedure
+- [[raw/2-ap30-30a-submission-exercise-df60658d]] - 已下载 ITU 来源文件：2. AP30/30A Submission Exercise
+- [[raw/3-ap30b-submission-exercise-87564c78]] - 已下载 ITU 来源文件：3. AP30B Submission Exercise
+- [[raw/ap30b-analysis-of-technical-examination-results]] - 已下载 ITU 来源文件：AP30B Analysis of Technical Examination results
+- [[raw/5-ap30-30a-analysis-of-technical-examination-results]] - 已下载 ITU 来源文件：5. AP30/30A Analysis of Technical Examination results
+- [[raw/6-ap30-30a-part-b-submission]] - 已下载 ITU 来源文件：6 AP30/30A Part B submission
+- [[raw/7-ap30b-part-b-submission]] - 已下载 ITU 来源文件：7 AP30B Part B submission
+- [[raw/8-considerations-on-part-a-and-part-b-submissions]] - 已下载 ITU 来源文件：8 Considerations on Part A and Part B submissions
+- [[raw/9-commenting-procedures]] - 已下载 ITU 来源文件：9 Commenting procedures
+- [[raw/itu-r-report-2171]] - 已下载 ITU 来源文件：ITU-R Report 2171
+- [[raw/itu-r-report-2233]] - 已下载 ITU 来源文件：ITU-R Report 2233​
+- [[raw/resolution-155-wrc-15]] - 已下载 ITU 来源文件：Resolution 155 (WRC-15)
+- [[raw/sns-ref-list-2022-annexes]] - 已下载 ITU 来源文件：SNS-ref-list-2022-annexes
+- [[raw/sns-ref-list-2022-a]] - 已下载 ITU 来源文件：SNS-ref-list-2022_a
+- [[raw/sns-ref-list-2022-c]] - 已下载 ITU 来源文件：SNS-ref-list-2022_c
+- [[raw/sns-ref-list-2022-e]] - 已下载 ITU 来源文件：SNS-ref-list-2022_e
+- [[raw/sns-ref-list-2022-f]] - 已下载 ITU 来源文件：SNS-ref-list-2022_f
+- [[raw/sns-ref-list-2022-r]] - 已下载 ITU 来源文件：SNS-ref-list-2022_r
+- [[raw/sns-ref-list-2022-s]] - 已下载 ITU 来源文件：SNS-ref-list-2022_s
+- [[raw/sns-ref-list-2023-annexes-2023]] - 已下载 ITU 来源文件：SNS-ref-list-2023-annexes-2023
+- [[raw/sns-ref-list-2023-a]] - 已下载 ITU 来源文件：SNS-ref-list-2023_a
+- [[raw/sns-ref-list-2023-c]] - 已下载 ITU 来源文件：SNS-ref-list-2023_c
+- [[raw/sns-ref-list-2023-e]] - 已下载 ITU 来源文件：SNS-ref-list-2023_e
+- [[raw/sns-ref-list-2023-f]] - 已下载 ITU 来源文件：SNS-ref-list-2023_f
+- [[raw/sns-ref-list-2023-r]] - 已下载 ITU 来源文件：SNS-ref-list-2023_r
+- [[raw/sns-ref-list-2023-s]] - 已下载 ITU 来源文件：SNS-ref-list-2023_s
+- [[raw/sns-ref-list-2024-annexes]] - 已下载 ITU 来源文件：SNS-ref-list-2024-annexes
+- [[raw/sns-ref-list-2024-a]] - 已下载 ITU 来源文件：SNS-ref-list-2024_a
+- [[raw/sns-ref-list-2024-c]] - 已下载 ITU 来源文件：SNS-ref-list-2024_c
+- [[raw/sns-ref-list-2024-e]] - 已下载 ITU 来源文件：SNS-ref-list-2024_e
+- [[raw/sns-ref-list-2024-f]] - 已下载 ITU 来源文件：SNS-ref-list-2024_f
+- [[raw/sns-ref-list-2024-r]] - 已下载 ITU 来源文件：SNS-ref-list-2024_r
+- [[raw/sns-ref-list-2024-s]] - 已下载 ITU 来源文件：SNS-ref-list-2024_s
+- [[raw/sns-ref-list-2025-annexes]] - 已下载 ITU 来源文件：SNS-ref-list-2025-annexes
+- [[raw/sns-ref-list-2025-a]] - 已下载 ITU 来源文件：SNS-ref-list-2025_a
+- [[raw/sns-ref-list-2025-c]] - 已下载 ITU 来源文件：SNS-ref-list-2025_c
+- [[raw/sns-ref-list-2025-e]] - 已下载 ITU 来源文件：SNS-ref-list-2025_e
+- [[raw/sns-ref-list-2025-f]] - 已下载 ITU 来源文件：SNS-ref-list-2025_f
+- [[raw/sns-ref-list-2025-r]] - 已下载 ITU 来源文件：SNS-ref-list-2025_r
+- [[raw/sns-ref-list-2025-s]] - 已下载 ITU 来源文件：SNS-ref-list-2025_s
+- [[raw/click-here-for-a-list-of-geostationary-satellite-networks-in-the-broadcasting-satellite-service-bss-and-its-associated-feeder-links-notified-and-published-in-application-of-the-provisions-of-article-5-of-appendices-30-and-30a-of-the-radio-regulations]] - 已下载 ITU 来源文件：Click here for a list of geostationary-satellite networks in the broadcasting-satellite Service (BSS) and its associated feeder links notified and published in application of the provisions of Article 5 of Appendices 30 and 30A of the Radio Regulations.
+- [[raw/click-here-for-a-list-of-geostationary-satellite-networks-in-the-fixed-satellite-service-fss-notified-and-published-in-application-of-the-provisions-of-article-8-of-appendix-30b-of-the-radio-regulations]] - 已下载 ITU 来源文件：Click here for a list of geostationary-satellite networks in the fixed-satellite Service (FSS) notified and published in application of the provisions of Article 8 of Appendix 30B of the Radio Regulations.
+- [[raw/final-act]] - 已下载 ITU 来源文件：Final Act
+- [[raw/resolution-1]] - 已下载 ITU 来源文件：Resolution 1
+- [[raw/resolution-2]] - 已下载 ITU 来源文件：Resolution 2
+- [[raw/space-protocol]] - 已下载 ITU 来源文件：Space Protocol
+- [[raw/procedure-in-e-submission]] - 已下载 ITU 来源文件：Procedure in e-Submission
+- [[raw/types-of-resubmission-and-required-actions]] - 已下载 ITU 来源文件：Types of Resubmission and required actions
+- [[raw/first-notification]] - 已下载 ITU 来源文件：First notification​
+- [[raw/request-for-no-11-32-examination]] - 已下载 ITU 来源文件：Request for No. 11.32 examination
+- [[raw/request-for-no-11-32a-examination]] - 已下载 ITU 来源文件：Request for No. 11.32A examination​
+- [[raw/request-for-no-11-32a-or-no-11-41]] - 已下载 ITU 来源文件：Request for No.11.32A or No. 11.41
+- [[raw/capture-of-coordination-agreement-with-administrations-at-group-level]] - 已下载 ITU 来源文件：Capture of coordination agreement with administrations at group level​
+- [[raw/user-interface]] - 已下载 ITU 来源文件：User interface
+- [[raw/user-interface-737b0683]] - 已下载 ITU 来源文件：User interface
+- [[raw/procedure-in-br-sis-validation]] - 已下载 ITU 来源文件：Procedure in BR-SIS Validation​
+- [[raw/gso-ap30b-esi-m-resolution-121-wrc-23]] - 已下载 ITU 来源文件：GSO ​ AP30B- ESI​M - Resolution 121 (WRC-23)
+- [[raw/guide-to-capture-of-steerable-beams-for-compliance-with-rop-no-21-16]] - 已下载 ITU 来源文件：Guide to capture of steerable beams for compliance with ROP No.21.16
+- [[raw/inter-satellite-link-resolution-679-wrc-23]] - 已下载 ITU 来源文件：Inter-satellite link - Resolution 679 (WRC-23)
+- [[raw/new-spacecap-interface-for-satellite-networks-subject-to-epfd-limits]] - 已下载 ITU 来源文件：New SpaceCap interface for satellite networks subject to EPFD limits
+- [[raw/6-1-c-8-b-3-c-necessary-bandwidth-for-active-sensors]] - 已下载 ITU 来源文件：6.1. ​​​​​​​ C.8.b.3.c Necessary bandwidth for Active Sensors​
+- [[raw/guideline-of-capturing-service-area-by-latitude]] - 已下载 ITU 来源文件：Guideline of capturing service area by latitude
+- [[raw/guide-to-capture-of-steerable-beams-for-compliance-with-rop-no-21-16-e83a4ff3]] - 已下载 ITU 来源文件：Guide to capture of steerable beams for compliance with ROP No.21.16​
+- [[raw/guideline-on-how-to-merge-api-and-cr-into-one-notification-notice]] - 已下载 ITU 来源文件：Guideline on how to merge API and CR into one Notification notice​
+- [[raw/simplified-guideline-on-how-to-capture-convert-service-area-from-srs-in-to-gims]] - 已下载 ITU 来源文件：Simplified guideline on how to capture (convert) service area (from SRS) in/to GIMS
+- [[raw/liaison-statement-to-working-parties-4c-5a-7b-and-7c]] - 已下载 ITU 来源文件：Liaison statement to Working Parties 4C, 5A, 7B and 7C​
+- [[raw/guide-on-rr5fatviewer-for-space-services]] - 已下载 ITU 来源文件：Guide on RR5FATViewer for Space Services
+- [[raw/rr5fatviewer-users-guide]] - 已下载 ITU 来源文件：RR5FATViewer Users Guide​
+- [[raw/programme]] - 已下载 ITU 来源文件：Programme
+- [[raw/list-of-participants]] - 已下载 ITU 来源文件：List of Participants
+- [[raw/registration-procedure]] - 已下载 ITU 来源文件：Registration Procedure
+- [[raw/speakers-bios]] - 已下载 ITU 来源文件：Speakers' Bios
+- [[raw/mr-alexandre-vallet]] - 已下载 ITU 来源文件：Mr. Alexandre Vallet
+- [[raw/mr-bharat-dudhia]] - 已下载 ITU 来源文件：Mr. Bharat Dudhia
+- [[raw/dick-tauber]] - 已下载 ITU 来源文件：Dick Tauber
+- [[raw/mr-ethan-lavan]] - 已下载 ITU 来源文件：Mr. Ethan Lavan
+- [[raw/moderated-by-guido-baraglia-director-sales-marketing-emea-sat-corp]] - 已下载 ITU 来源文件：( Moderated by Guido Baraglia, Director, Sales & Marketing, EMEA – SAT corp)
+- [[raw/howard-feldman]] - 已下载 ITU 来源文件：Howard Feldman
+- [[raw/mrs-julie-zoller]] - 已下载 ITU 来源文件：Mrs Julie Zoller
+- [[raw/lisa-hobbs]] - 已下载 ITU 来源文件：Lisa Hobbs
+- [[raw/mark-rawlins]] - 已下载 ITU 来源文件：Mark Rawlins
+- [[raw/martin-coleman]] - 已下载 ITU 来源文件：Martin Coleman
+- [[raw/mr-mehdi-siasifar]] - 已下载 ITU 来源文件：Mr. Mehdi Siasifar
+- [[raw/nicolas-dubik]] - 已下载 ITU 来源文件：Nicolas Dubik
+- [[raw/mr-nigel-fry]] - 已下载 ITU 来源文件：Mr. Nigel Fry
+- [[raw/mrs-harrison-patricia]] - 已下载 ITU 来源文件：Mrs. Harrison Patricia
+- [[raw/pierre-berta]] - 已下载 ITU 来源文件：Pierre Berta
+- [[raw/dr-rob-rideout]] - 已下载 ITU 来源文件：Dr. Rob Rideout
+- [[raw/roland-smith]] - 已下载 ITU 来源文件：Roland Smith
+- [[raw/mrs-tanja-masson-zwaa-n]] - 已下载 ITU 来源文件：Mrs. Tanja Masson - Zwaa n
+- [[raw/thierry-balanche]] - 已下载 ITU 来源文件：Thierry Balanche
+- [[raw/mr-victor-vasiliev]] - 已下载 ITU 来源文件：Mr. Victor Vasiliev
+- [[raw/mr-yasir-hassan]] - 已下载 ITU 来源文件：Mr. Yasir Hassan
+- [[raw/dr-ibrahim-oz]] - 已下载 ITU 来源文件：Dr. Ibrahim Oz
+- [[raw/prague-declaration-on-small-satellite-regulation-and-communication-systems]] - 已下载 ITU 来源文件：Prague Declaration on Small Satellite Regulation and Communication Systems
+- [[raw/english]] - 已下载 ITU 来源文件：English
+- [[raw/fran-ais]] - 已下载 ITU 来源文件：Français
+- [[raw/espa-ol]] - 已下载 ITU 来源文件：Español
+- [[raw/practical-information-about-argentina]] - 已下载 ITU 来源文件：Practical Information about Argentina
+- [[raw/keynote-speech-by-yvon-henri-itu]] - 已下载 ITU 来源文件：Keynote Speech by Yvon Henri - ITU
+- [[raw/opening-speech-by-hector-huici-secretary-icts-argentina]] - 已下载 ITU 来源文件：Opening Speech by Hector Huici - Secretary ICTs Argentina
+- [[raw/english-bfbc5dc1]] - 已下载 ITU 来源文件：English
+- [[raw/fran-ais-dfc2a030]] - 已下载 ITU 来源文件：Français
+- [[raw/espa-ol-802945a8]] - 已下载 ITU 来源文件：Español
+- [[raw/practical-information-about-argentina-1bd460ec]] - 已下载 ITU 来源文件：Practical Information about Argentina
+- [[raw/list-of-participants-42eef7e9]] - 已下载 ITU 来源文件：List of Participants
+- [[raw/opening-by-mr-maniewicz-director-br]] - 已下载 ITU 来源文件：Opening by Mr. Maniewicz, Director BR
+- [[raw/hotel-padma-resort-booking-form]] - 已下载 ITU 来源文件：Hotel Padma Resort Booking Form
+- [[raw/symposium-programme]] - 已下载 ITU 来源文件：Symposium Programme
+- [[raw/invitation]] - 已下载 ITU 来源文件：Invitation
+- [[raw/speaker-guidelines]] - 已下载 ITU 来源文件：Speaker Guidelines
+- [[raw/interference-to-space-services]] - 已下载 ITU 来源文件：Interference to Space Services
+- [[raw/publication-catalogue]] - 已下载 ITU 来源文件：Publication Catalogue
+- [[raw/br-ific-3009-correction-to-br-ific-2999]] - 已下载 ITU 来源文件：BR IFIC 3009: Correction to BR IFIC 2999
+- [[raw/br-ific-3006-update-of-e-submission-system]] - 已下载 ITU 来源文件：BR IFIC 3006: Update of e-Submission system
+- [[raw/br-ific-3012-br-ific-online]] - 已下载 ITU 来源文件：BR IFIC 3012: BR IFIC online
+- [[raw/br-ific-3013-br-ific-online]] - 已下载 ITU 来源文件：BR IFIC 3013: BR IFIC online​
+- [[raw/presentation-of-the-br-ific-space-services]] - 已下载 ITU 来源文件：Presentation of the BR IFIC (Space services)​
+- [[raw/explanation]] - 已下载 ITU 来源文件：Explanation
+- [[raw/sns-v9-1-diagram]] - 已下载 ITU 来源文件：SNS V9.1 diagram
+- [[raw/how-to-consult-exceedingly-large-notices]] - 已下载 ITU 来源文件：How to consult exceedingly large notices​
+- [[raw/br-ific-user-guide]] - 已下载 ITU 来源文件：BR IFIC user guide
+- [[raw/sns-v9-1]] - 已下载 ITU 来源文件：SNS V9.1
+- [[raw/itu-r-contribution-to-the-report-on-the-long-term-sustainability-of-outer-space-activities]] - 已下载 ITU 来源文件：ITU-R Contribution to the Report on the Long-term sustainability of outer space activities
+- [[raw/publication-notice]] - 已下载 ITU 来源文件：Publication notice
+- [[raw/parts1-2-3]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-29d8d5aa]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-ba3aebe2]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-c089a735]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-c0cab354]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-7ca02f98]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-438f3cbb]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-d512b580]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-be8ad4d4]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/parts1-2-3-12c4a467]] - 已下载 ITU 来源文件：Parts1/2/3
+- [[raw/using-the-br-ific-with-other-br-tools]] - 已下载 ITU 来源文件：Using the BR IFIC with other BR tools
+- [[raw/t-he-master-international-frequency-register-mifr-including-all-the-frequencies-prescribed-for-common-use]] - 已下载 ITU 来源文件：t​he Master International Frequency Register (MIFR) (including all the frequencies prescribed for common use)​;
+- [[raw/itu-source-c7425b2c]] - 已下载 ITU 来源文件：前言
+- [[raw/readme]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-ac20989c]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-5b97cc0a]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-09152873]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-8f146454]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-a1f29717]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-3128213e]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-9296f761]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-a85f1d1f]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/readme-0ab8765b]] - 已下载 ITU 来源文件：ReadMe
+- [[raw/239]] - 已下载 ITU 来源文件：239
+- [[raw/240]] - 已下载 ITU 来源文件：240
+- [[raw/241]] - 已下载 ITU 来源文件：241
+- [[raw/242]] - 已下载 ITU 来源文件：242
+- [[raw/243]] - 已下载 ITU 来源文件：243
+- [[raw/156]] - 已下载 ITU 来源文件：156
+- [[raw/157]] - 已下载 ITU 来源文件：157
+- [[raw/158]] - 已下载 ITU 来源文件：158
+- [[raw/159]] - 已下载 ITU 来源文件：159
+- [[raw/160]] - 已下载 ITU 来源文件：160
+- [[raw/161]] - 已下载 ITU 来源文件：161
+- [[raw/162]] - 已下载 ITU 来源文件：162
+- [[raw/163]] - 已下载 ITU 来源文件：163
+- [[raw/164]] - 已下载 ITU 来源文件：164
+- [[raw/165]] - 已下载 ITU 来源文件：165
+- [[raw/225]] - 已下载 ITU 来源文件：225
+- [[raw/226]] - 已下载 ITU 来源文件：226
+- [[raw/227]] - 已下载 ITU 来源文件：227
+- [[raw/228]] - 已下载 ITU 来源文件：228
+- [[raw/229]] - 已下载 ITU 来源文件：229
+- [[raw/230]] - 已下载 ITU 来源文件：230
+- [[raw/359]] - 已下载 ITU 来源文件：359
+- [[raw/360]] - 已下载 ITU 来源文件：360
+- [[raw/361]] - 已下载 ITU 来源文件：361
+- [[raw/362]] - 已下载 ITU 来源文件：362
+- [[raw/363]] - 已下载 ITU 来源文件：363
+- [[raw/1092-1093-1094]] - 已下载 ITU 来源文件：1092, 1093 & 1094
+- [[raw/1095-1096]] - 已下载 ITU 来源文件：1095 & 1096
+- [[raw/1097-1098-1099-1100]] - 已下载 ITU 来源文件：1097, 1098, 1099 & 1100
+- [[raw/1101-1102]] - 已下载 ITU 来源文件：1101 & 1102
+- [[raw/1103]] - 已下载 ITU 来源文件：1103
+- [[raw/1104-1105-1106]] - 已下载 ITU 来源文件：1104, 1105 & 1106
+- [[raw/1107-1108]] - 已下载 ITU 来源文件：1107 & 1108
+- [[raw/1109-1110-1111-1112-1113-1114]] - 已下载 ITU 来源文件：1109, 1110, 1111, 1112, 1113 & 1114
+- [[raw/525-526]] - 已下载 ITU 来源文件：525 & 526
+- [[raw/527-528]] - 已下载 ITU 来源文件：527 & 528
+- [[raw/529-530]] - 已下载 ITU 来源文件：529 & 530
+- [[raw/531]] - 已下载 ITU 来源文件：531
+- [[raw/532-533-534-535]] - 已下载 ITU 来源文件：532, 533, 534 & 535
+- [[raw/536]] - 已下载 ITU 来源文件：536
+- [[raw/537-538]] - 已下载 ITU 来源文件：537 & 538
+- [[raw/english-338fdeef]] - 已下载 ITU 来源文件：English
+- [[raw/english-3f7b9857]] - 已下载 ITU 来源文件：English
+- [[raw/english-e2e20e53]] - 已下载 ITU 来源文件：English
+- [[raw/engl-ish]] - 已下载 ITU 来源文件：Engl​ish
+- [[raw/general-criteria-conditions-approved-by-the-1st-frequency-coordination-meeting-on-ge8-4-plan-optimization-for-africa]] - 已下载 ITU 来源文件：General criteria/conditions approved by the 1st Frequency Coordination Meeting on GE8​​4 Plan optimization for Africa
+- [[raw/general-criteria-conditions-to-be-approved-by-the-1st-frequency-coordination-meeting-on-ge84-plan-optimization-for-africa]] - 已下载 ITU 来源文件：General criteria/conditions to be approved by the 1st frequency coordination meeting on GE84 Plan optimization for Africa
+- [[raw/preliminary-program]] - 已下载 ITU 来源文件：Preliminary Program
+- [[raw/english-7ab2f8c8]] - 已下载 ITU 来源文件：English
+- [[raw/info-ge84opt-1]] - 已下载 ITU 来源文件：INFO / GE84Opt-1
+- [[raw/info-ge84opt-2-it-u-tools-for-preparation-and-validation-of-requirements]] - 已下载 ITU 来源文件：INFO / GE84Opt-2 - IT​U Tools for preparation and Validation of requirements
+- [[raw/invitation-letter]] - 已下载 ITU 来源文件：Invitation Letter​
+- [[raw/ge84-optimization-tool-in-etools]] - 已下载 ITU 来源文件：GE84 Optimization tool in eTools
+- [[raw/ge84-optimization-tool-in-etools-5956feaa]] - 已下载 ITU 来源文件：GE84 Optimization tool in eTools
+- [[raw/ge84-plan-optimization-project-general-overview]] - 已下载 ITU 来源文件：GE84 Plan optimization project general overview
+- [[raw/compatibility-analysis-for-new-frequency-requirements]] - 已下载 ITU 来源文件：Compatibility analysis for new frequency requirements
+- [[raw/compatibility-analysis-for-new-frequency-requirements-a129bdab]] - 已下载 ITU 来源文件：Compatibility analysis for new frequency requirements
+- [[raw/installation-of-the-br-software]] - 已下载 ITU 来源文件：Installation of the BR software
+- [[raw/tools-for-preparation-and-validation-of-requirements]] - 已下载 ITU 来源文件：Tools for preparation and validation of requirements
+- [[raw/overview-of-the-ebroadcasting-platform]] - 已下载 ITU 来源文件：Overview of the eBroadcasting platform
+- [[raw/propagation-model-tools-using-rec-itu-r-p-1812-and-p-1546]] - 已下载 ITU 来源文件：Propagation model tools using Rec. ITU-R P.1812 and P.1546
+- [[raw/general-criteria-conditions-as-approved-by-the-1st-frequency-coordination-meeting-on-ge84-plan-optimization-for-africa]] - 已下载 ITU 来源文件：General criteria/conditions as approved by the 1st frequency coordination meeting on GE84 Plan optimization for Africa
+- [[raw/invitation-letter-c0a92119]] - 已下载 ITU 来源文件：Invitation Letter​
+- [[raw/preliminary-program-9378a3ad]] - 已下载 ITU 来源文件：Preliminary Program
+- [[raw/invitation-letter-cd45cd63]] - 已下载 ITU 来源文件：Invitation Letter
+- [[raw/practical-session-groups]] - 已下载 ITU 来源文件：Practical session Groups
+- [[raw/circular-letter-cr-448]] - 已下载 ITU 来源文件：Circular ​Letter CR/448
+- [[raw/compatibility-analysis-on-etools]] - 已下载 ITU 来源文件：Compatibility analysis on eTools
+- [[raw/optimization-on-etools]] - 已下载 ITU 来源文件：Optimization on eTools
+- [[raw/english-a4b5c66e]] - 已下载 ITU 来源文件：English
+- [[raw/english-cc71bffb]] - 已下载 ITU 来源文件：English
+- [[raw/fran-ais-f6cab7ed]] - 已下载 ITU 来源文件：Franç​ais
+- [[raw/ge84-optimization-project]] - 已下载 ITU 来源文件：GE84 Optimization Project
+- [[raw/ge84-plan-optimization-project-general-overview-52118ef2]] - 已下载 ITU 来源文件：GE84 Plan optimization project general overview
+- [[raw/ge84-plan-procedures]] - 已下载 ITU 来源文件：GE84 Plan Procedures
+- [[raw/brief-status-of-atu-r-main-programs]] - 已下载 ITU 来源文件：Brief Status of ATU-R Main Programs
+- [[raw/digital-audio-broadcasting-in-the-uk]] - 已下载 ITU 来源文件：Digital Audio Broadcasting in the UK
+- [[raw/digital-audio-broadcasting-in-france]] - 已下载 ITU 来源文件：Digital Audio Broadcasting in France
+- [[raw/ge84-calculations-on-etools]] - 已下载 ITU 来源文件：GE84 calculations on eTools
+- [[raw/ge84-optimization-tool-new-features]] - 已下载 ITU 来源文件：GE84 Optimization tool - New features
+- [[raw/search-for-new-fm-frequencies]] - 已下载 ITU 来源文件：Search for new FM frequencies
+- [[raw/ebroadcasting]] - 已下载 ITU 来源文件：eBroadcasting
+- [[raw/propagation-model-tools-rec-itu-r-p-1812-and-itu-r-p-1546]] - 已下载 ITU 来源文件：Propagation model tools - Rec. ITU-R P.1812 and ITU-R P.1546
+- [[raw/article-5-flowchart]] - 已下载 ITU 来源文件：Article 5 - flowchart)
+- [[raw/faq-on-the-transition-period]] - 已下载 ITU 来源文件：FAQ on the transition period
+- [[raw/article-4-flowchart]] - 已下载 ITU 来源文件：Article 4 - flowchart
+- [[raw/article-4-flowchart-c5f7f3ab]] - 已下载 ITU 来源文件：Article 4 - flowchart
+- [[raw/article4-flowchart]] - 已下载 ITU 来源文件：Article4 - flowchart
+- [[raw/article-4-flowchart-7c000540]] - 已下载 ITU 来源文件：Article 4 - flowchart
+- [[raw/article-4-flowchart-fe92ce4d]] - 已下载 ITU 来源文件：Article 4 - flowchart
+- [[raw/article-5-flowchart-1fbfe177]] - 已下载 ITU 来源文件：Article 5 - flowchart
+- [[raw/technical-data-used-by-european-vhf-uhf-broadcasting-conference-1961]] - 已下载 ITU 来源文件：Technical Data used by European VHF/UHF Broadcasting Conference, 1961
+- [[raw/list-of-administrations]] - 已下载 ITU 来源文件：List of Administrations
+- [[raw/recommendation-itu-r-m-1874-technical-and-operational-characteristics-of-oceanographic-radars-operating-in-sub-bands-within-the-frequency-range-3-50-mhz]] - 已下载 ITU 来源文件：Recommendation ITU-R M.1874 Technical and operational characteristics of oceanographic radars operating in sub-bands within the frequency range 3-50 MHz
+- [[raw/report-itu-r-m-2234-the-feasibility-of-sharing-sub-bands-between-oceanographic-radars-operating-in-the-radiolocation-service-and-fixed-and-mobile-services-within-the-frequency-band-3-50-mhz]] - 已下载 ITU 来源文件：Report ITU-R M.2234 The feasibility of sharing sub-bands between oceanographic radars operating in the radiolocation service and fixed and mobile services within the frequency band 3-50 MHz
+- [[raw/resolutions-612-wrc-12]] - 已下载 ITU 来源文件：Resolutions 612 (WRC-12)
+- [[raw/flowchart-on-coordination-procedure-for-other-primary-services-under-article-4-of-regional-agreement-ge06]] - 已下载 ITU 来源文件：Flowchart on coordination procedure for other primary services under Article 4 of Regional Agreement GE06
+- [[raw/flowchart-on-notification-procedure-for-other-primary-services-under-article-5-of-regional-agreement-ge06]] - 已下载 ITU 来源文件：Flowchart on notification procedure for other primary services under Article 5 of Regional Agreement GE06
+- [[raw/ge06-procedures-for-primary-terrestrial-services-other-than-broadcasting-in-the-planning-area-and-bands-governed-by-the-regional-agreement-ge06]] - 已下载 ITU 来源文件：GE06 procedures for primary terrestrial services other than broadcasting in the planning area and bands governed by the Regional Agreement GE06
+- [[raw/ge06l-original-list-of-assignments-to-other-primary-terrestrial-services-as-of-17-06-2006]] - 已下载 ITU 来源文件：GE06L - original List of assignments to other primary terrestrial services (as of 17.06.2006)
+- [[raw/appendix-25-to-rr]] - 已下载 ITU 来源文件：Appendix 25 to RR
+- [[raw/appendix-26-to-rr]] - 已下载 ITU 来源文件：​Appendix 26 to RR
+- [[raw/appendix-27-to-rr]] - 已下载 ITU 来源文件：Appendix 27 to RR
+- [[raw/terrestrial-stations-non-shared-non-planned-bands]] - 已下载 ITU 来源文件：Terrestrial stations (non-shared, non-planned bands);
+- [[raw/terrestrial-stations-operating-in-the-bands-above-100-mhz-shared-with-space-services-shared-bands]] - 已下载 ITU 来源文件：Terrestrial stations operating in the bands above 100 MHz shared with Space services (shared bands);
+- [[raw/transmitting-or-receiving-coast-radiotelephone-stations-in-the-exclusive-maritime-mobile-bands-between-4-000-and-27-500-khz-rr-appendix-25]] - 已下载 ITU 来源文件：Transmitting or receiving coast radiotelephone stations in the exclusive Maritime mobile bands between 4 000 and 27 500 kHz (RR Appendix 25);
+- [[raw/aeronautical-stations-in-the-exclusive-aeronautical-mobile-or-bands-between-3-025-and-18-030-khz-rr-appendix-26]] - 已下载 ITU 来源文件：Aeronautical stations in the exclusive aeronautical mobile (OR) bands between 3 025 and 18 030 kHz (RR Appendix 26);
+- [[raw/aeronautical-stations-in-the-exclusive-aeronautical-mobile-r-bands-between-2-850-and-22-000-khz-rr-appendix-27]] - 已下载 ITU 来源文件：Aeronautical stations in the exclusive aeronautical mobile (R) bands between 2 850 and 22 000 kHz (RR Appendix 27);
+- [[raw/maritime-radionavigation-service-stations-in-the-european-maritime-area-in-the-frequency-band-283-5-315-khz-submitted-by-parties-to-the-agreement-ge85-ema]] - 已下载 ITU 来源文件：Maritime radionavigation service stations in the European Maritime Area in the frequency band 283.5 - 315 kHz, submitted by parties to the Agreement (GE85-EMA);
+- [[raw/aeronautical-radionavigation-stations-in-the-european-maritime-area-in-the-band-283-5-315-khz-submitted-by-parties-to-the-agreement-ge85-ema]] - 已下载 ITU 来源文件：Aeronautical radionavigation stations in the European Maritime Area in the band 283.5-315 kHz, submitted by parties to the Agreement (GE85-EMA);
+- [[raw/maritime-mobile-and-aeronautical-radionavigation-stations-in-frequency-bands-415-435-435-495-505-526-5-1-606-5-1-625-1-635-1-800-2-045-2-160-khz-submitted-by-parties-to-the-agreement-ge85-mm-r1]] - 已下载 ITU 来源文件：Maritime mobile and aeronautical radionavigation stations in frequency bands 415 - 435, 435 - 495, 505 - 526.5, 1 606.5 - 1 625, 1 635 - 1 800, 2 045 - 2 160 kHz, submitted by parties to the Agreement (GE85-MM-R1);
+- [[raw/fixed-and-land-mobile-stations-in-frequency-bands-1-606-5-1-625-khz-1-635-1-800-khz-submitted-by-parties-to-the-agreement-ge85-mm-r1]] - 已下载 ITU 来源文件：Fixed and land mobile stations in frequency bands 1 606.5 - 1 625 kHz, 1 635 - 1 800 kHz, submitted by parties to the Agreement (GE85-MM-R1).
+- [[raw/coordination-procedure-under-the-provision-of-rr9-21]] - 已下载 ITU 来源文件：Coordination procedure under the provision of RR9.21
+- [[raw/section-i-general-provisions]] - 已下载 ITU 来源文件：Section I - General provisions
+- [[raw/section-ii-allocation-of-international-series-and-assignment-of-call-signs]] - 已下载 ITU 来源文件：Section II - Allocation of international series and assignment of call signs
+- [[raw/section-iii-formation-of-call-signs]] - 已下载 ITU 来源文件：Section III - Formation of call signs
+- [[raw/section-iv-identification-of-stations-using-radiotelephony]] - 已下载 ITU 来源文件：Section IV - Identification of stations using radiotelephony
+- [[raw/section-v-selective-call-numbers-in-the-maritime-mobile-service]] - 已下载 ITU 来源文件：Section V - Selective call numbers in the maritime mobile Service
+- [[raw/section-vi-maritime-mobile-service-identities-in-the-maritime-mobile-service-and-the-maritime-mobile-satellite-service]] - 已下载 ITU 来源文件：Section VI - Maritime mobile service identities in the maritime mobile service and the maritime mobile-satellite service
+- [[raw/section-vii-special-provisions]] - 已下载 ITU 来源文件：Section VII - Special provisions
+- [[raw/table-of-call-sign-formation-possibilities]] - 已下载 ITU 来源文件：​Table of call sign formation possibilities
+- [[raw/coordination-of-terrestrial-stations-operating-in-the-bands-shared-with-space-services]] - 已下载 ITU 来源文件：Coordination of terrestrial stations operating in the bands shared with space services:
+- [[raw/examination-with-respect-to-conformity-with-coordination-procedures]] - 已下载 ITU 来源文件：Examination with respect to conformity with coordination procedures;
+- [[raw/examination-with-respect-to-conformity-with-a-world-or-regional-plan]] - 已下载 ITU 来源文件：Examination with respect to conformity with a world or regional plan;
+- [[raw/resolution-5-of-ge85-mm-r1]] - 已下载 ITU 来源文件：Resolution 5 of GE85-MM-R1
+- [[raw/overview-of-frequency-allotment-and-assignment-plans]] - 已下载 ITU 来源文件：​ Overview of frequency allotment and assignment Plans
+- [[raw/regulatory-examination]] - 已下载 ITU 来源文件：Regulatory examination;
+- [[raw/rr5-15]] - 已下载 ITU 来源文件：RR5.15
+- [[raw/technical-examination-e-g-probability-of-harmful-interference]] - 已下载 ITU 来源文件：Technical examination (e.g. probability of harmful interference).
+- [[raw/article-6-of-the-radio-regulations]] - 已下载 ITU 来源文件：Article 6 of the Radio Regulations
+- [[raw/1-st]] - 已下载 ITU 来源文件：​ 1​ st
+- [[raw/documents-with-which-stations-on-board-ship-and-aircraft-shall-be-provided-appendix-16]] - 已下载 ITU 来源文件：Documents with which stations on board ship and aircraft shall be provided (Appendix 16)
+- [[raw/aton-e]] - 已下载 ITU 来源文件：AtoN-E
+- [[raw/example-of-notification-file-multiple-ship-stations]] - 已下载 ITU 来源文件：Example of notification file (multiple ship stations)
+- [[raw/data-elements-for-electronic-submission-pdf]] - 已下载 ITU 来源文件：Data elements for electronic submission (PDF)
+- [[raw/example]] - 已下载 ITU 来源文件：Example ​
+- [[raw/example-c564d4e5]] - 已下载 ITU 来源文件：Example
+- [[raw/example-cb9873e6]] - 已下载 ITU 来源文件：Example
+- [[raw/description-of-fields]] - 已下载 ITU 来源文件：Description of fields
+- [[raw/manufacturer-ids-for-devices-using-a-freeform-number-identity]] - 已下载 ITU 来源文件：​Manufacturer IDs for devices using a freeform number identity
+- [[raw/ais-automatic-identification-system-service]] - 已下载 ITU 来源文件：AIS - Automatic Identification System service
+- [[raw/ces-cp-systems-in-the-maritime-mobile-satellite-service-that-provide-a-public-correspondence-service]] - 已下载 ITU 来源文件：CES-CP - Systems in the maritime mobile satellite service that provide a public correspondence service
+- [[raw/ces-coast-earth-stations]] - 已下载 ITU 来源文件：CES - Coast earth stations
+- [[raw/cp-public-correspondence-service]] - 已下载 ITU 来源文件：CP - Public correspondence service
+- [[raw/example-dsc-watch-service-form]] - 已下载 ITU 来源文件：Example DSC Watch Service form​
+- [[raw/dsc-watch-watch-keeping-using-digital-selective-calling-techniques]] - 已下载 ITU 来源文件：DSC-WATCH - Watch-keeping using digital selective calling techniques ​
+- [[raw/med-advice-transmitting-medical-advice]] - 已下载 ITU 来源文件：MED-ADVICE - Transmitting medical advice ​
+- [[raw/meteo-meteo-bulletins]] - 已下载 ITU 来源文件：METEO - Meteo bulletins
+- [[raw/navarea-navarea-coordinators]] - 已下载 ITU 来源文件：NAVAREA Navarea coordinators ​
+- [[raw/navinfo-transmitting-to-ships-navigational-and-meteorological-warnings-and-urgent-information-msi]] - 已下载 ITU 来源文件：NAVINFO - Transmitting to ships navigational and meteorological warnings and urgent information (MSI ​
+- [[raw/notice-nav-transmitting-notices-to-navigators]] - 已下载 ITU 来源文件：NOTICE-NAV - Transmitting notices to navigators
+- [[raw/pilot-pilot-stations]] - 已下载 ITU 来源文件：PILOT - Pilot stations
+- [[raw/portinfo-port-stations]] - 已下载 ITU 来源文件：PORTINFO - Port stations ​
+- [[raw/rcc-s-rescue-coordination-centres-mrcc-rcc-mrsc-jrcc]] - 已下载 ITU 来源文件：RCC(s) - Rescue coordination centres (MRCC, RCC, MRSC, JRCC) ​
+- [[raw/sar-agency]] - 已下载 ITU 来源文件：SAR AGENCY
+- [[raw/utc-radio-time-signals]] - 已下载 ITU 来源文件：UTC - Radio time signals ​
+- [[raw/vts-vts-vessel-traffic-services-stations]] - 已下载 ITU 来源文件：VTS - VTS (Vessel Traffic Services) stations
+- [[raw/user-guide-and-reference-tables]] - 已下载 ITU 来源文件：User Guide and Reference Tables
+- [[raw/frequently-asked-questions]] - 已下载 ITU 来源文件：Frequently asked questions
+- [[raw/preparation-and-amendment-of-service-publications-and-online-information-systems-provisions-20-15-to-20-17]] - 已下载 ITU 来源文件：Preparation and amendment of service publications and online information systems (provisions 20.15 to 20.17)
+- [[raw/provisions-of-the-radio-regulations-concerning-ship-stations-radio-licences-pdf]] - 已下载 ITU 来源文件：Provisions of the Radio Regulations concerning ship stations radio licences.pdf
+- [[raw/resolution-356-wrc-07]] - 已下载 ITU 来源文件：Resolution 356 (WRC-07)
+- [[raw/reference-tables]] - 已下载 ITU 来源文件：Reference tables​
+- [[raw/notification-form-msword]] - 已下载 ITU 来源文件：Notification form (MSWord)
+- [[raw/standard-form-for-ship-station-licence-recommendation-7-rev-wrc-97]] - 已下载 ITU 来源文件：Standard form for ship station Licence -RECOMMENDATION 7 (REV.WRC-97)
+- [[raw/terminology-used-in-the-accounting-of-the-maritime-mobiles-services]] - 已下载 ITU 来源文件：Terminology used in the Accounting of the Maritime Mobiles Services >
+- [[raw/list-v-user-guide]] - 已下载 ITU 来源文件：​​List V User Guide
+- [[raw/notification-form-ms-word]] - 已下载 ITU 来源文件：Notification form (MS Word)
+- [[raw/notification-form-ms-word-4a3b4165]] - 已下载 ITU 来源文件：Notification form (MS Word)
+- [[raw/example-8ab4368f]] - 已下载 ITU 来源文件：Example
+- [[raw/data-elements-for-electronic-notification-pdf]] - 已下载 ITU 来源文件：​ Data elements for electronic notification (PDF)
+- [[raw/electronic-data-format]] - 已下载 ITU 来源文件：electronic data format​
+- [[raw/resolution-205-rev-wrc-19]] - 已下载 ITU 来源文件：Resolution 205 (Rev.WRC-19)
+- [[raw/preface]] - 已下载 ITU 来源文件：Preface >
+- [[raw/appendix-10-of-the-rr]] - 已下载 ITU 来源文件：Appendix 10 of the RR
+- [[raw/appendix-9-of-the-rr]] - 已下载 ITU 来源文件：Appendix 9 of the RR
+- [[raw/article-15-of-the-rr]] - 已下载 ITU 来源文件：Article 15 of the RR
+- [[raw/fxm-submission-guidelines]] - 已下载 ITU 来源文件：FXM Submission guidelines
+- [[raw/guidelines]] - 已下载 ITU 来源文件：Guidelines
+- [[raw/how-to-use-evalidation]] - 已下载 ITU 来源文件：How to use eValidation
+- [[raw/lfmf-guidelines]] - 已下载 ITU 来源文件：LFMF Guidelines
+- [[raw/learn-more]] - 已下载 ITU 来源文件：Learn more
+- [[raw/os-guide-guidelines-for-ge06-submissions-related-to-terrestrial-services-other-than-broadcasting]] - 已下载 ITU 来源文件：OS-Guide (Guidelines for GE06 submissions related to terrestrial services other than broadcasting)
+- [[raw/more-f9e8fe11]] - 已下载 ITU 来源文件：More
+- [[raw/more-05379ee4]] - 已下载 ITU 来源文件：More
+- [[raw/download-itu-smpte-agreement]] - 已下载 ITU 来源文件：Download ITU-SMPTE Agreement
+- [[raw/download-itu-iec-agreement]] - 已下载 ITU 来源文件：Download ITU-IEC Agreement
+- [[raw/download-itu-iso-agreement]] - 已下载 ITU 来源文件：Download ITU-ISO Agreement
+- [[raw/template]] - 已下载 ITU 来源文件：Template
+- [[raw/7-rev-wrc-97]] - 已下载 ITU 来源文件：7 (Rev.WRC-97)​
+- [[raw/8-warc-79]] - 已下载 ITU 来源文件：8 (WARC-79)​
+- [[raw/9-warc-79]] - 已下载 ITU 来源文件：9 (WARC-79)​
+- [[raw/16-rev-wrc-19]] - 已下载 ITU 来源文件：16 (Rev.WRC-19)
+- [[raw/34-rev-wrc-23]] - 已下载 ITU 来源文件：34 (Rev.WRC-23)
+- [[raw/36-rev-wrc-19]] - 已下载 ITU 来源文件：36 (Rev.WRC-19)​​
+- [[raw/37-rev-wrc-23]] - 已下载 ITU 来源文件：37 (Rev.WRC-23)​
+- [[raw/63-rev-wrc-19]] - 已下载 ITU 来源文件：63 (Rev.WRC-19)
+- [[raw/71-warc-79]] - 已下载 ITU 来源文件：71 (WARC-79)​​
+- [[raw/75-rev-wrc-15]] - 已下载 ITU 来源文件：75 (Rev.WRC-15)​​
+- [[raw/76-wrc-12]] - 已下载 ITU 来源文件：76 (WRC-12)
+- [[raw/100-rev-wrc-03]] - 已下载 ITU 来源文件：100 (Rev.WRC-03)​​
+- [[raw/206-rev-wrc-23]] - 已下载 ITU 来源文件：206 (Rev.WRC-23)
+- [[raw/207-re-v-wrc-19]] - 已下载 ITU 来源文件：207 (Re​v.WRC-19)​
+- [[raw/208-wrc-19]] - 已下载 ITU 来源文件：208 (WRC-19)​
+- [[raw/316-rev-wrc-19]] - 已下载 ITU 来源文件：316 (Rev.WRC-19)​
+- [[raw/401-warc-79]] - 已下载 ITU 来源文件：401 (WARC-79)
+- [[raw/503-rev-wrc-19]] - 已下载 ITU 来源文件：503 (Rev.WRC-19)
+- [[raw/506-warc-79]] - 已下载 ITU 来源文件：506 (WARC-79)​
+- [[raw/520-warc-92]] - 已下载 ITU 来源文件：520 (WARC-92)
+- [[raw/522-wrc-97]] - 已下载 ITU 来源文件：​​522 (WRC-97)​
+- [[raw/608-rev-wrc-07]] - 已下载 ITU 来源文件：608 (Rev.WRC-07)
+- [[raw/622-wrc-97]] - 已下载 ITU 来源文件：​​622 (WRC-97
+- [[raw/707-rev-wrc-23]] - 已下载 ITU 来源文件：707 (Rev.WRC-23)​
+- [[raw/724-wrc-07]] - 已下载 ITU 来源文件：724 (WRC-07)​​
+- [[raw/1-rev-wrc-97]] - 已下载 ITU 来源文件：​1 (Rev.WRC-97)
+- [[raw/2-rev-wrc-03]] - 已下载 ITU 来源文件：​​2 (Rev.WRC-03)​
+- [[raw/7-rev-wrc-19]] - 已下载 ITU 来源文件：7 (Rev.WRC-19)
+- [[raw/10-rev-wrc-2000]] - 已下载 ITU 来源文件：​​ 10 (Rev.WRC-2000)​
+- [[raw/13-rev-wrc-97]] - 已下载 ITU 来源文件：13 (Rev.WRC-97)
+- [[raw/15-rev-wrc-03]] - 已下载 ITU 来源文件：​​​15 (Rev.WRC-03)​
+- [[raw/405-warc-79]] - 已下载 ITU 来源文件：405 (WARC-79)
+- [[raw/416-wrc-07]] - 已下载 ITU 来源文件：​​ 416 (WRC-07)​
+- [[raw/417-rev-wrc-15]] - 已下载 ITU 来源文件：​​ 417 (Rev.WRC-15)​​
+- [[raw/418-rev-wrc-19]] - 已下载 ITU 来源文件：418 (Rev.WRC-19)
+- [[raw/422-wrc-12]] - 已下载 ITU 来源文件：​​ 422 (WRC-12)​
+- [[raw/425-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 425 (Rev.WRC-19)​
+- [[raw/20-rev-wrc-03]] - 已下载 ITU 来源文件：​​ 20 (Rev.WRC-03)
+- [[raw/506-rev-wrc-97]] - 已下载 ITU 来源文件：506 (Rev.WRC-97)
+- [[raw/507-rev-wrc-19]] - 已下载 ITU 来源文件：​​507 (Rev.WRC-19)
+- [[raw/517-rev-wrc-19]] - 已下载 ITU 来源文件：​​517 (Rev.WRC-19)
+- [[raw/526-rev-wrc-12]] - 已下载 ITU 来源文件：526 (Rev.WRC-12)
+- [[raw/528-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 528 (Rev.WRC-19)​
+- [[raw/536-wrc-97]] - 已下载 ITU 来源文件：536 (WRC-97)
+- [[raw/539-rev-wrc-19]] - 已下载 ITU 来源文件：539 (Rev.WRC-19)
+- [[raw/543-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 543 (Rev.WRC-19)​
+- [[raw/548-rev-wrc-12]] - 已下载 ITU 来源文件：548 (Rev.WRC-12)
+- [[raw/550-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 550 (Rev.WRC-19)​​
+- [[raw/554-wrc-12]] - 已下载 ITU 来源文件：​​554 (WRC-​12)
+- [[raw/558-wrc-19]] - 已下载 ITU 来源文件：​ 558 (WRC-19)​​
+- [[raw/559-wrc-19]] - 已下载 ITU 来源文件：559 (WRC-19)
+- [[raw/608-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 608 (Rev.WRC-19)​
+- [[raw/609-rev-wrc-07]] - 已下载 ITU 来源文件：609 (Rev.WRC-07)
+- [[raw/610-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 610 (Rev.WRC-19)​​
+- [[raw/612-rev-wrc-12]] - 已下载 ITU 来源文件：​​ 612 (Rev.WRC-12)​
+- [[raw/642-warc-79]] - 已下载 ITU 来源文件：642 (WARC-79)
+- [[raw/646-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 646 (Rev.WRC-19)​
+- [[raw/647-rev-wrc-19]] - 已下载 ITU 来源文件：647 (Rev.WRC-19)
+- [[raw/660-wrc-19]] - 已下载 ITU 来源文件：​​ 660 (WRC-19)​
+- [[raw/703-rev-wrc-07]] - 已下载 ITU 来源文件：703 (Rev.WRC-07)
+- [[raw/705-rev-wrc-15]] - 已下载 ITU 来源文件：​​ 705 (Rev.WRC-15)​​
+- [[raw/729-rev-wrc-07]] - 已下载 ITU 来源文件：729 (Rev.WRC-07)
+- [[raw/27-rev-wrc-19]] - 已下载 ITU 来源文件：27 (Rev.WRC-19)
+- [[raw/732-rev-wrc-12]] - 已下载 ITU 来源文件：​​​ 732 (Rev.WRC-12)​​
+- [[raw/739-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 739 (Rev.WRC-19)​
+- [[raw/741-rev-wrc-15]] - 已下载 ITU 来源文件：741 (Rev.WRC-15)
+- [[raw/743-wrc-03]] - 已下载 ITU 来源文件：​​ 743 (WRC-03)​​
+- [[raw/748-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 748 (Rev.WRC-19)
+- [[raw/750-rev-wrc-19]] - 已下载 ITU 来源文件：750 (Rev.WRC-19)
+- [[raw/751-wrc-07]] - 已下载 ITU 来源文件：​​ 751 (WRC-07)​
+- [[raw/itu-source-94623eac]] - 已下载 ITU 来源文件：​​
+- [[raw/759-wrc-15]] - 已下载 ITU 来源文件：​759 (WRC-15)
+- [[raw/761-rev-wrc-19]] - 已下载 ITU 来源文件：761 (Rev.WRC-19)
+- [[raw/762-wrc-15]] - 已下载 ITU 来源文件：​​ 762 (WRC-15)​
+- [[raw/768-wrc-19]] - 已下载 ITU 来源文件：768 (WRC-19)
+- [[raw/769-wrc-19]] - 已下载 ITU 来源文件：​​​ 769 (WRC-19)​
+- [[raw/771-wrc-19]] - 已下载 ITU 来源文件：​​ 771 (WRC-19)​
+- [[raw/34-rev-wrc-19]] - 已下载 ITU 来源文件：34 (Rev.WRC-19)
+- [[raw/901-rev-wrc-15]] - 已下载 ITU 来源文件：​​ 901 (Rev.WRC-15)​
+- [[raw/903-rev-wrc-19]] - 已下载 ITU 来源文件：​​ 903 (Rev.WRC-19)​​​
+- [[raw/906-rev-wrc-15]] - 已下载 ITU 来源文件：​​ 906 (Rev.WRC-15)​
+- [[raw/4-rev-wrc-03]] - 已下载 ITU 来源文件：4 (Rev.WRC-03)
+- [[raw/40-rev-wrc-19]] - 已下载 ITU 来源文件：40 (Rev.WRC-19)
+- [[raw/42-rev-wrc-19]] - 已下载 ITU 来源文件：42 (Rev.WRC-19)​​
+- [[raw/63-rev-wrc-12]] - 已下载 ITU 来源文件：63 (Rev.WRC-12)
+- [[raw/72-rev-wrc-19]] - 已下载 ITU 来源文件：​72 (Rev.WRC-19)​
+- [[raw/74-rev-wrc-03]] - 已下载 ITU 来源文件：74 (Rev.WRC-03)
+- [[raw/80-rev-wrc-07]] - 已下载 ITU 来源文件：​ 80 (Rev.WRC-07)​
+- [[raw/81-rev-wrc-15]] - 已下载 ITU 来源文件：81 (Rev.WRC-15)​
+- [[raw/86-rev-wrc-07]] - 已下载 ITU 来源文件：86 (Rev.WRC-07)
+- [[raw/95-rev-wrc-19]] - 已下载 ITU 来源文件：​​95 (Rev.WRC-19)​
+- [[raw/111-orb-88]] - 已下载 ITU 来源文件：111 (Orb-88)
+- [[raw/114-rev-wrc-15]] - 已下载 ITU 来源文件：114 (Rev.WRC 15)
+- [[raw/122-rev-wrc-19]] - 已下载 ITU 来源文件：122 (Rev.WRC-19)
+- [[raw/125-rev-wrc-12]] - 已下载 ITU 来源文件：125 (Rev.WRC-12)
+- [[raw/143-rev-wrc-19]] - 已下载 ITU 来源文件：​​143 (Rev.WRC-19)
+- [[raw/144-rev-wrc-15]] - 已下载 ITU 来源文件：​​144 (Rev.WRC-15)
+- [[raw/145-rev-wrc-19]] - 已下载 ITU 来源文件：145 (Rev.WRC-19)​
+- [[raw/147-wrc-07]] - 已下载 ITU 来源文件：​147 (WRC-07)​
+- [[raw/148-rev-wrc-15]] - 已下载 ITU 来源文件：​148 (Rev.WRC-15)​
+- [[raw/149-rev-wrc-12]] - 已下载 ITU 来源文件：​149 (Rev.WRC-12)​
+- [[raw/150-wrc-12]] - 已下载 ITU 来源文件：150 (WRC-12)​​​​
+- [[raw/154-rev-wrc-15]] - 已下载 ITU 来源文件：154 (Rev.WRC-15)
+- [[raw/155-rev-wrc-19]] - 已下载 ITU 来源文件：155 (Rev.WRC-19)​​​
+- [[raw/163-wrc-15]] - 已下载 ITU 来源文件：​​163 (WRC-15)​​
+- [[raw/164-wrc-15]] - 已下载 ITU 来源文件：​​164 (WRC-15)​​​
+- [[raw/205-rev-wrc-19]] - 已下载 ITU 来源文件：​​205 (Rev.WRC-19)​​
+- [[raw/207-re-v-wrc-15]] - 已下载 ITU 来源文件：​207 (Re​v.WRC-15)​​
+- [[raw/215-rev-wrc-12]] - 已下载 ITU 来源文件：215 (Rev.WRC-12)
+- [[raw/240-wrc-19]] - 已下载 ITU 来源文件：​240 (WRC-19)​
+- [[raw/331-rev-wrc-12]] - 已下载 ITU 来源文件：​​331 (Rev.WRC-12)​
+- [[raw/339-rev-wrc-07]] - 已下载 ITU 来源文件：​​339 (Rev.WRC-07)​
+- [[raw/343-rev-wrc-12]] - 已下载 ITU 来源文件：​343 (Rev.WRC-12)
+- [[raw/344-rev-wrc-19]] - 已下载 ITU 来源文件：344 (Rev.WRC-19)
+- [[raw/352-wrc-03]] - 已下载 ITU 来源文件：352 (WRC-03)
+- [[raw/356-rev-wrc-19]] - 已下载 ITU 来源文件：356 (Rev.WRC-19)
+- [[raw/5-rev-wrc-23]] - 已下载 ITU 来源文件：5 (Rev.WRC-23)
+- [[raw/8-wrc-23]] - 已下载 ITU 来源文件：​8 (WRC-23)​​​
+- [[raw/12-rev-wrc-23]] - 已下载 ITU 来源文件：12 (Rev.WRC-23)​​​​
+- [[raw/18-rev-wrc-23]] - 已下载 ITU 来源文件：18 (Rev.WRC-23)
+- [[raw/22-rev-wrc-23]] - 已下载 ITU 来源文件：​22 (Rev.WRC-23)​
+- [[raw/25-rev-wrc-23]] - 已下载 ITU 来源文件：25 (Rev.WRC-23)
+- [[raw/32-rev-wrc-23]] - 已下载 ITU 来源文件：32 (Rev.WRC-23)
+- [[raw/35-rev-wrc-23]] - 已下载 ITU 来源文件：​35 (Rev.WRC-23)​
+- [[raw/49-rev-wrc-23]] - 已下载 ITU 来源文件：49 (Rev.WRC-23)​
+- [[raw/55-rev-wrc-23]] - 已下载 ITU 来源文件：​55 (Rev.WRC-23)​
+- [[raw/76-rev-wrc-23]] - 已下载 ITU 来源文件：76 (Rev.WRC-23)
+- [[raw/85-rev-wrc-23]] - 已下载 ITU 来源文件：​85 (Rev.WRC-23)​
+- [[raw/99-rev-wrc-23]] - 已下载 ITU 来源文件：99 (Rev.WRC-23)​​​​​​
+- [[raw/121-wrc-23]] - 已下载 ITU 来源文件：121 (WRC-23)
+- [[raw/123-wrc-23]] - 已下载 ITU 来源文件：123 (WRC-23)
+- [[raw/126-wrc-23]] - 已下载 ITU 来源文件：126 (WRC-23)​​
+- [[raw/140-rev-wrc-23]] - 已下载 ITU 来源文件：140 (Rev.WRC-23)​​​​​
+- [[raw/156-rev-wrc-23]] - 已下载 ITU 来源文件：156 (Rev.WRC-23)​​​
+- [[raw/165-rev-wrc-23]] - 已下载 ITU 来源文件：​165 (Rev.WRC-23)​​​
+- [[raw/166-rev-wrc-23]] - 已下载 ITU 来源文件：166 (Rev.WRC-23)​​
+- [[raw/167-rev-wrc-23]] - 已下载 ITU 来源文件：167 (Rev.WRC-23)​​​​​​
+- [[raw/168-rev-wrc-23]] - 已下载 ITU 来源文件：168 (Rev.WRC-23)
+- [[raw/169-rev-wrc-23]] - 已下载 ITU 来源文件：​​169 (Rev.WRC-23)​
+- [[raw/170-rev-wrc-23]] - 已下载 ITU 来源文件：​170 (Rev.WRC-23)​
+- [[raw/212-rev-wrc-23]] - 已下载 ITU 来源文件：​​212 (Rev.WRC-23)
+- [[raw/213-wrc-23]] - 已下载 ITU 来源文件：213 (WRC-23)​
+- [[raw/217-rev-wrc-23]] - 已下载 ITU 来源文件：​217 (Rev.WRC-23)​
+- [[raw/218-wrc-23]] - 已下载 ITU 来源文件：218 (WRC-23)
+- [[raw/219-wrc-23]] - 已下载 ITU 来源文件：219 (WRC-23)
+- [[raw/220-wrc-23]] - 已下载 ITU 来源文件：220 (WRC-23)
+- [[raw/221-rev-wrc-23]] - 已下载 ITU 来源文件：221 (Rev.WRC-23)​​
+- [[raw/222-rev-wrc-23]] - 已下载 ITU 来源文件：​222 (Rev.WRC-23)
+- [[raw/223-rev-wrc-23]] - 已下载 ITU 来源文件：​223 (Rev.WRC-23)
+- [[raw/224-rev-wrc-23]] - 已下载 ITU 来源文件：224 (Rev.WRC-23)
+- [[raw/225-rev-wrc-23]] - 已下载 ITU 来源文件：225 (Rev.WRC-23)
+- [[raw/229-rev-wrc-23]] - 已下载 ITU 来源文件：229 (Rev.WRC-23)​
+- [[raw/235-rev-wrc-23]] - 已下载 ITU 来源文件：​235 (Rev.WRC-23)​
+- [[raw/241-rev-wrc-23]] - 已下载 ITU 来源文件：​241 (Rev.WRC-23)
+- [[raw/242-rev-wrc-23]] - 已下载 ITU 来源文件：​242 (Rev.WRC-23)​
+- [[raw/243-rev-wrc-23]] - 已下载 ITU 来源文件：243 (Rev.WRC-23)​
+- [[raw/244-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 244 (Rev.WRC-23)​
+- [[raw/251-rev-wrc-23]] - 已下载 ITU 来源文件：​​251 (Rev.WRC-23)​​
+- [[raw/349-rev-w-rc-23]] - 已下载 ITU 来源文件：​349 (Rev.W​RC-23)​
+- [[raw/354-rev-wrc-23]] - 已下载 ITU 来源文件：​354 (Rev.WRC-23)
+- [[raw/363-rev-wrc-23]] - 已下载 ITU 来源文件：363 (Rev.WRC-23)
+- [[raw/364-wrc-23]] - 已下载 ITU 来源文件：364 (WRC-23)​​
+- [[raw/365-wrc-23]] - 已下载 ITU 来源文件：365 (WRC-23)
+- [[raw/366-wrc-23]] - 已下载 ITU 来源文件：366 (WRC-23)​
+- [[raw/406-wrc-23]] - 已下载 ITU 来源文件：406 (WRC-23)​​​
+- [[raw/411-wrc-23]] - 已下载 ITU 来源文件：411 (WRC-23)
+- [[raw/413-rev-wrc-23]] - 已下载 ITU 来源文件：​ 413 (Rev.WRC-23)​
+- [[raw/424-rev-wrc-23]] - 已下载 ITU 来源文件：424 (Rev.WRC-23)
+- [[raw/535-rev-wrc-23]] - 已下载 ITU 来源文件：535 (Rev.WRC-23)
+- [[raw/552-rev-wrc-23]] - 已下载 ITU 来源文件：552 (Rev.WRC-23)
+- [[raw/553-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 553 (Rev.WRC-23)​
+- [[raw/655-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 655 (Rev.WRC-23)​​​
+- [[raw/664-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 664 (Rev.WRC-23)​
+- [[raw/673-rev-wrc-23]] - 已下载 ITU 来源文件：​​​ 673 (Rev.WRC-23)
+- [[raw/675-wrc-23]] - 已下载 ITU 来源文件：675 (WRC-23)
+- [[raw/676-wrc-23]] - 已下载 ITU 来源文件：676 (WRC-23)
+- [[raw/677-wrc-23]] - 已下载 ITU 来源文件：677 (WRC-23)​
+- [[raw/678-wrc-23]] - 已下载 ITU 来源文件：678 (WRC-23)​
+- [[raw/679-wrc-23]] - 已下载 ITU 来源文件：679 (WRC-23)
+- [[raw/716-rev-wrc-23]] - 已下载 ITU 来源文件：​​​ 716 (Rev.WRC-23)​
+- [[raw/721-wrc-23]] - 已下载 ITU 来源文件：721 (WRC-23)​
+- [[raw/722-wrc-23]] - 已下载 ITU 来源文件：722 (WRC-23)​
+- [[raw/731-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 731 (Rev.WRC-23)​
+- [[raw/744-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 744 (Rev.WRC-23)​
+- [[raw/749-rev-wrc-23]] - 已下载 ITU 来源文件：749 (Rev.WRC-23)
+- [[raw/760-rev-wrc-23]] - 已下载 ITU 来源文件：760 (Rev.WRC-23)​
+- [[raw/770-wrc-23]] - 已下载 ITU 来源文件：​​ 770 (WRC-23)​​
+- [[raw/804-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 804 (Rev.WRC-23)​
+- [[raw/902-rev-wrc-23]] - 已下载 ITU 来源文件：902 (Rev.WRC-23)
+- [[raw/910-wrc-23]] - 已下载 ITU 来源文件：910 (WRC-23)​
+- [[raw/how-to-use]] - 已下载 ITU 来源文件：How to use
+- [[raw/user-guide]] - 已下载 ITU 来源文件：User guide
+- [[raw/working-party-5d-workshop-research-views-on-imt-beyond-2020-february-2014]] - 已下载 ITU 来源文件：Working Party 5D Workshop - Research views on IMT beyond 2020 (February 2014)
+- [[raw/status-of-the-studies]] - 已下载 ITU 来源文件：Status of the studies
+- [[raw/ceatec-japan-2015-international-workshop-on-5g-mobile-communication-systems]] - 已下载 ITU 来源文件：CEATEC JAPAN 2015 - International Workshop on 5G Mobile Communication Systems
+- [[raw/res-809-wrc-15]] - 已下载 ITU 来源文件：Res.809 (WRC-15)
+- [[raw/res-238-wrc-15]] - 已下载 ITU 来源文件：Res.238 (WRC-15)
+- [[raw/terms-of-reference]] - 已下载 ITU 来源文件：Terms of Reference
+- [[raw/open-source-implementation-of-recommendation-itu-r-m-2101]] - 已下载 ITU 来源文件：Open-source implementation of Recommendation ITU-R M.2101​
+- [[raw/more-details-s-ee-here]] - 已下载 ITU 来源文件：More details, s​ee here
+- [[raw/more-details-for-the-programme-s-ee-here]] - 已下载 ITU 来源文件：More details for the programme, s​ee here
+- [[raw/here]] - 已下载 ITU 来源文件：here​
+- [[raw/list-of-itu-r-recommendations-and-reports-on-imt]] - 已下载 ITU 来源文件：List of ITU-R Recommendations and Reports on IMT
+- [[raw/format-of-itu-r-recommendations]] - 已下载 ITU 来源文件：Format of ITU-R Recommendations
+- [[raw/mou-between-itu-association-of-radio-industries-and-business-china-communications-standards-association-telecom-6110245d]] - 已下载 ITU 来源文件：MoU between ITU, Association of Radio Industries and Business, China Communications Standards Association, Telecommunications Technology Association and Telecommunication Technology Committee
+- [[raw/moc-between-the-international-civil-aviation-organization-icao-and-the-international-telecommunication-union-it-bfbcb1fd]] - 已下载 ITU 来源文件：MoC between the International Civil Aviation Organization (ICAO) and the International Telecommunication Union (ITU) for providing a framework for enhanced cooperation regarding the protection of the global navigation satellite system from harmful interference with a potential impact on aviation safety
+- [[raw/template-669da85e]] - 已下载 ITU 来源文件：Template
+- [[raw/categorization-of-the-w-a-rc-resolutions-in-force]] - 已下载 ITU 来源文件：Categorization of the W(A)RC Resolutions ​in force
+- [[raw/categorization-of-the-w-a-rc-recommendations-in-force]] - 已下载 ITU 来源文件：Categorization of the W(A)RC Recommendations in force
+- [[raw/itu-r-outputs-approved-during-the-2019-2023-study-period]] - 已下载 ITU 来源文件：ITU-R outputs approved during the 2019-2023 study period​​
+- [[raw/recently-approved-itu-r-outputs-2023-2027-study-period]] - 已下载 ITU 来源文件：Recently approved ITU-R outputs (2023-2027 study period)
+- [[raw/guidelines-for-registration-and-access-to-virtual-sessions]] - 已下载 ITU 来源文件：Guidelines for registration and access to Virtual sessions​​​
+- [[raw/176-rev-wrc-23]] - 已下载 ITU 来源文件：176 (Rev.WRC-23)​​​
+- [[raw/129-wrc-23]] - 已下载 ITU 来源文件：129 (WRC-23)
+- [[raw/130-wrc-23]] - 已下载 ITU 来源文件：130 (WRC-23)
+- [[raw/726-wrc-23]] - 已下载 ITU 来源文件：726 (WRC-23)​
+- [[raw/14-wrc-23]] - 已下载 ITU 来源文件：14 (WRC-23)​​​​
+- [[raw/131-wrc-23]] - 已下载 ITU 来源文件：131 (WRC-23)​
+- [[raw/663-rev-wrc-23]] - 已下载 ITU 来源文件：663 (Rev.WRC-23)
+- [[raw/775-rev-wrc-23]] - 已下载 ITU 来源文件：​​ 775 (Rev.WRC-23)​
+- [[raw/249-rev-wrc-23]] - 已下载 ITU 来源文件：​249 (Rev.WRC-23)​
+- [[raw/252-wrc-23]] - 已下载 ITU 来源文件：252 (WRC-23)​​
+- [[raw/253-wrc-23]] - 已下载 ITU 来源文件：​​​​​253 (WRC-23)​
+- [[raw/254-wrc-23]] - 已下载 ITU 来源文件：254 (WRC-23)
+- [[raw/680-wrc-23]] - 已下载 ITU 来源文件：680 (WRC-23)​
+- [[raw/681-wrc-23]] - 已下载 ITU 来源文件：681 (WRC-23)​
+- [[raw/682-wrc-23]] - 已下载 ITU 来源文件：682 (WRC-23)​
+- [[raw/712-wrc-23]] - 已下载 ITU 来源文件：712 (WRC-23)
+- [[raw/674-wrc-23]] - 已下载 ITU 来源文件：674 (WRC-23)​​
+- [[raw/26-rev-wrc-23]] - 已下载 ITU 来源文件：​​26 (Rev.WRC-23)​
+- [[raw/813-wrc-23]] - 已下载 ITU 来源文件：813 (WRC-23)​​​
+- [[raw/133-wrc-23]] - 已下载 ITU 来源文件：133 (WRC-23)
+- [[raw/255-wrc-23]] - 已下载 ITU 来源文件：255 (WRC-23)​
+- [[raw/256-wrc-23]] - 已下载 ITU 来源文件：256 (WRC-23)​
+- [[raw/683-wrc-23]] - 已下载 ITU 来源文件：683 (WRC-23)​
+- [[raw/684-wrc-23]] - 已下载 ITU 来源文件：684 (WRC-23)​
+- [[raw/685-wrc-23]] - 已下载 ITU 来源文件：685 (WRC-23)​
+- [[raw/686-wrc-23]] - 已下载 ITU 来源文件：686 (WRC-23)
+- [[raw/814-wrc-23]] - 已下载 ITU 来源文件：814 (WRC-23)
+- [[raw/assignment-of-texts-to-working-party-5d]] - 已下载 ITU 来源文件：Assignment of texts to Working Party 5D
+- [[raw/imt-family-history]] - 已下载 ITU 来源文件：​IMT Family History​​​
+- [[raw/summaries-of-the-progress-of-the-studies-requested-in-the-itu-r-resolutions-relevant-to-study-group-5-and-of-ot-cb13cee7]] - 已下载 ITU 来源文件：Summaries of the progress of the studies requested in the ITU-R Resolutions relevant to Study Group 5 and of other activities in relation to the ITU-R Resolutions​​
+- [[raw/working-party-5d-work-related-to-wrc-27-agenda-items-and-or-as-requested-by-wrc-23-and-cpm27-1]] - 已下载 ITU 来源文件：Working Party 5D work related to WRC-27 agenda items and/or as requested by WRC-23 and CPM27-1​
+- [[raw/itu-r-working-party-5d-planned-meeting-schedule-for-years-2015-2020]] - 已下载 ITU 来源文件：ITU-R Working Party 5D Planned Meeting Schedule for Years 2015-2020
+- [[raw/extract-from-wp-5d-liaison-statement-to-task-group-5-1-document-5-1-36-att-1]] - 已下载 ITU 来源文件：Extract from WP 5D Liaison Statement to Task Group 5/1 (Document 5-1/36, Att. 1)
+- [[raw/5g-india-forum]] - 已下载 ITU 来源文件：5G India Forum
+- [[raw/arib-imt-2020-evaluation-group]] - 已下载 ITU 来源文件：ARIB IMT-2020 Evaluation Group
+- [[raw/additional-details-associated-with-figure-1-above-including-a-table-of-the-anticipated-imt-2020-related-deliverables]] - 已下载 ITU 来源文件：Additional details associated with Figure 1 above including a table of the anticipated IMT-2020 related deliverables
+- [[raw/wireless-world-research-forum]] - 已下载 ITU 来源文件：​​Wireless World Research Forum
+- [[raw/here-ecc5ebc9]] - 已下载 ITU 来源文件：here
+- [[raw/here-a515c7ec]] - 已下载 ITU 来源文件：here​
+- [[raw/here-8dce9666]] - 已下载 ITU 来源文件：here​
+- [[raw/here-673f054c]] - 已下载 ITU 来源文件：here
+- [[raw/evaluation-group-registration-form]] - 已下载 ITU 来源文件：Evaluation Group registration form
+- [[raw/res-609-tor-m16]] - 已下载 ITU 来源文件：res-609_ToR_M16
+- [[raw/presentation]] - 已下载 ITU 来源文件：presentation​
+- [[raw/recommendation-608-rev-wrc-07]] - 已下载 ITU 来源文件：Recommendation 608 (Rev. WRC-07)
+- [[raw/resolution-609-rev-wrc-07]] - 已下载 ITU 来源文件：Resolution 609 (Rev. WRC-07)
+- [[raw/resolution-610-rev-wrc-19]] - 已下载 ITU 来源文件：Resolution 610 (Rev. WRC-19)
+- [[raw/t-reg-wtsadraft-2024-pdf-c]] - 已下载 ITU 来源文件：T-REG-WTSADRAFT-2024-PDF-C
+- [[raw/t-reg-wtsadraft-2024-pdf-e]] - 已下载 ITU 来源文件：T-REG-WTSADRAFT-2024-PDF-E
+- [[raw/dfs-security-audit-guidelines]] - 已下载 ITU 来源文件：DFS security audit guidelines
+- [[raw/security-audit-of-various-dfs-applications]] - 已下载 ITU 来源文件：Security audit of various DFS applications
+- [[raw/fstp-acc-rempart]] - 已下载 ITU 来源文件：FSTP-ACC-RemPart
+- [[raw/download-report]] - 已下载 ITU 来源文件：Download report
+- [[raw/itu-mainstream-accessibility-flyer]] - 已下载 ITU 来源文件：ITU Mainstream Accessibility - Flyer
+- [[raw/download-report-02857501]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-76021ad0]] - 已下载 ITU 来源文件：Download report
+- [[raw/english-54d79eaf]] - 已下载 ITU 来源文件：English
+- [[raw/download-report-01bff1c1]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-7ce21726]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-6c913b08]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-77c192cd]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-76d54201]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-c2b9b69c]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-07936771]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-36f2a065]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-b03631e7]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-84521e63]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-ef00a1a6]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-654c8cce]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-0d415784]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-6f123c4b]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-b371f874]] - 已下载 ITU 来源文件：Download report
+- [[raw/download-report-e52884fd]] - 已下载 ITU 来源文件：Download report
+- [[raw/list-of-activities-on-the-implementation-of-the-itu-c-i-action-plan]] - 已下载 ITU 来源文件：List of activities on the implementation of the ITU C&I Action plan
+- [[raw/programme-40de4871]] - 已下载 ITU 来源文件：Programme
+- [[raw/programme-69d58770]] - 已下载 ITU 来源文件：Programme
+- [[raw/network-of-women-in-itu-t-terms-of-reference-2025]] - 已下载 ITU 来源文件：Network-of-Women-in-ITU-T_Terms-of-Reference_2025
+- [[raw/terms-of-reference-053315fc]] - 已下载 ITU 来源文件：Terms of Reference​
+- [[raw/presentation-1]] - 已下载 ITU 来源文件：Presentation 1
+- [[raw/presentation-2]] - 已下载 ITU 来源文件：Presentation 2
+- [[raw/presentation-dfdb86cf]] - 已下载 ITU 来源文件：Presentation
+- [[raw/myworkspace]] - 已下载 ITU 来源文件：MyWorkspace
+- [[raw/voluntary-contributions]] - 已下载 ITU 来源文件：Voluntary contributions
+- [[raw/final-list-of-participants]] - 已下载 ITU 来源文件：Final List of Participants
+- [[raw/programme-committee]] - 已下载 ITU 来源文件：Programme Committee​​
+- [[raw/rules-for-presentation-of-itu-t-iso-iec-common-texts]] - 已下载 ITU 来源文件：Rules for presentation of ITU-T | ISO/IEC common texts
+- [[raw/view-emf-guide-summary-presentation]] - 已下载 ITU 来源文件：View EMF Guide summary presentation
+- [[raw/info-sheet]] - 已下载 ITU 来源文件：Info Sheet
+- [[raw/download-report-ef8ce4b2]] - 已下载 ITU 来源文件：Download report
+- [[raw/access-to-the-brochure]] - 已下载 ITU 来源文件：​Access to the brochure
+- [[raw/cyber-security-resilience-assessment-toolkit-for-dfs-critical-infrastructure]] - 已下载 ITU 来源文件：Cyber Security Resilience​ Assessment toolkit for DFS Critical Infrastructure
+- [[raw/security-recommendations-for-regulators-and-dfs-providers-developed-under-figi]] - 已下载 ITU 来源文件：Security recommendations for regulators and DFS providers developed under FIGI
+- [[raw/presentation-4619b49e]] - 已下载 ITU 来源文件：presentation​
+- [[raw/emf-flyer]] - 已下载 ITU 来源文件：EMF Flyer
+- [[raw/session-chairs]] - 已下载 ITU 来源文件：session chairs
+- [[raw/users]] - 已下载 ITU 来源文件：users
+- [[raw/mou-among-itu-t-ilac-and-iaf]] - 已下载 ITU 来源文件：MoU among ITU-T, ILAC and IAF
+- [[raw/information-note]] - 已下载 ITU 来源文件：Information Note​
+- [[raw/dfs-consumer-competency-framework]] - 已下载 ITU 来源文件：DFS consumer competency framework
+- [[raw/security-testing-for-ussd-and-stk-based-dfs-applications]] - 已下载 ITU 来源文件：Security testing for USSD- and STK-based DFS applications​
+- [[raw/implementation-of-secure-authentication-technologies-for-dfs]] - 已下载 ITU 来源文件：Implementation of secure authentication technologies for DFS
+- [[raw/piloting-the-methodology-for-measurement-of-qos-kpis-for-digital-financial-services-in-ghana]] - 已下载 ITU 来源文件：Piloting the methodology for measurement of QoS KPIs for digital financial services in Ghana
+- [[raw/methodology-for-measurement-of-quality-of-service-qos-key-performance-indicators-kpis-for-digital-financial-services]] - 已下载 ITU 来源文件：Methodology for measurement of quality of service (QoS) key performance indicators (KPIs) for digital financial services
+- [[raw/methodology-for-measurement-of-qos-kpis-for-inter-operator-and-cross-border-peer-to-peer-money-transfer]] - 已下载 ITU 来源文件：Methodology for measurement of QoS KPIs for inter-operator and cross-border peer-to-peer money transfer
+- [[raw/unlicensed-digital-investment-schemes]] - 已下载 ITU 来源文件：Unlicensed digital investment schemes
+- [[raw/guidelines-and-template-for-question-texts]] - 已下载 ITU 来源文件：Guidelines and template for Question texts
+- [[raw/c]] - 已下载 ITU 来源文件：C
+- [[raw/e]] - 已下载 ITU 来源文件：E
+- [[raw/c-bd0e517e]] - 已下载 ITU 来源文件：C
+- [[raw/e-f7e57343]] - 已下载 ITU 来源文件：E
+- [[raw/guidance-for-e-164-and-e212-applicants]] - 已下载 ITU 来源文件：Guidance for E.164 and E212 applicants
+- [[raw/academia-members-benefits-at-itu-t]] - 已下载 ITU 来源文件：Academia members’ benefits at ITU-T
+- [[raw/presentation-27b21d98]] - 已下载 ITU 来源文件：Presentation
+- [[raw/pdf-version]] - 已下载 ITU 来源文件：​PDF version
+- [[raw/jointly-administered-oid-registers]] - 已下载 ITU 来源文件：Jointly Administered OID Registers
+- [[raw/sg5-meeting-highlights]] - 已下载 ITU 来源文件：SG5 meeting Highlights
+- [[raw/itu-source-ad891d37]] - 已下载 ITU 来源文件：​
+- [[raw/fellowship-request-form]] - 已下载 ITU 来源文件：fellowship request form​
+- [[raw/introductory-presentation-on-sg5]] - 已下载 ITU 来源文件：Introductory presentation on SG5​​
+- [[raw/working-methods-for-the-collaboration-between-itu-t-sg5-and-etsi-tc-ee]] - 已下载 ITU 来源文件：Working methods for the collaboration between ITU-T SG5 and ETSI TC EE​
+- [[raw/itu-t-guideline]] - 已下载 ITU 来源文件：ITU-T Guideline
+- [[raw/asn-1-per-encoding-instructions-2011-edition]] - 已下载 ITU 来源文件：ASN.1 PER Encoding Instructions (2011 Edition)
+- [[raw/brooklyn-6g-summit-excerpt-2-november-2023]] - 已下载 ITU 来源文件：Brooklyn 6G Summit (Excerpt), 2 November 2023
+- [[raw/com-itu-25-may-2023]] - 已下载 ITU 来源文件：Com-ITU, 25 May 2023​
+- [[raw/wtsa-16-resolution-32]] - 已下载 ITU 来源文件：WTSA-16 Resolution 32
+- [[raw/tsag]] - 已下载 ITU 来源文件：TSAG
+- [[raw/sg2]] - 已下载 ITU 来源文件：SG2
+- [[raw/sg3]] - 已下载 ITU 来源文件：SG3
+- [[raw/sg5]] - 已下载 ITU 来源文件：SG5
+- [[raw/sg11]] - 已下载 ITU 来源文件：SG11
+- [[raw/sg12]] - 已下载 ITU 来源文件：SG12
+- [[raw/sg13]] - 已下载 ITU 来源文件：SG13
+- [[raw/sg15]] - 已下载 ITU 来源文件：SG15
+- [[raw/sg17]] - 已下载 ITU 来源文件：SG17
+- [[raw/sg20]] - 已下载 ITU 来源文件：SG20
+- [[raw/sg21]] - 已下载 ITU 来源文件：SG21
+- [[raw/more-info]] - 已下载 ITU 来源文件：more info
+- [[raw/ensure-that-you-only-print-through-the-proton-and-neutron-print-servers]] - 已下载 ITU 来源文件：ensure that you only print through the proton and neutron print servers
+- [[raw/remote-participation-overview-pdf]] - 已下载 ITU 来源文件：Remote-Participation-Overview.pdf
+- [[raw/itu-t-focus-group-document-template]] - 已下载 ITU 来源文件：ITU-T Focus Group document template
+- [[raw/itu-t-iso-iec-common-text-skeleton-template]] - 已下载 ITU 来源文件：ITU-T | ISO/IEC common text skeleton template
+- [[raw/itu-t-recommendation-skeleton-template]] - 已下载 ITU 来源文件：ITU-T Recommendation skeleton template
+- [[raw/itu-t-supplement-skeleton-template]] - 已下载 ITU 来源文件：ITU-T Supplement skeleton template
+- [[raw/itu-t-implementer-s-guide-template]] - 已下载 ITU 来源文件：ITU-T Implementer's Guide template
+- [[raw/itu-t-technical-paper-template]] - 已下载 ITU 来源文件：ITU-T Technical Paper template
+- [[raw/itu-t-technical-report-template]] - 已下载 ITU 来源文件：ITU-T Technical Report template
+- [[raw/a-1-justification-template-for-new-recommendations]] - 已下载 ITU 来源文件：A.1 justification template for new Recommendations
+- [[raw/a-13-justification-template-for-new-non-normative-work-items]] - 已下载 ITU 来源文件：A.13 justification template for new non-normative work items
+- [[raw/a-25-justification-template-for-incorporating-text-from-other-organizations]] - 已下载 ITU 来源文件：A.25 justification template for incorporating text from other organizations
+- [[raw/5g-proof-of-concept-demonstrations]] - 已下载 ITU 来源文件：5G Proof-of-Concept Demonstrations​
+- [[raw/fellowship-form]] - 已下载 ITU 来源文件：Fellowship form​
+- [[raw/04-2025]] - 已下载 ITU 来源文件：04-2025
+- [[raw/11-2025]] - 已下载 ITU 来源文件：11-2025​
+- [[raw/fellowships-form]] - 已下载 ITU 来源文件：Fellowships Form
+- [[raw/fellowship-form-4e9df438]] - 已下载 ITU 来源文件：Fellowship form
+- [[raw/itu-source-336eeb12]] - 已下载 ITU 来源文件：​
+- [[raw/file]] - 已下载 ITU 来源文件：File​
+- [[raw/use-of-the-ieee-assigned-organizationally-unique-identif-i-er-for-itu-t-with-ieee-std-802-local-and-metropolita-267e16d2]] - 已下载 ITU 来源文件：Use of the IEEE assigned Organizationally Unique Identif​i​er for ITU-T with IEEE Std 802 Local and Metropolitan Area Networks (2025-10-24)​
+- [[raw/invitation-letter-request-form]] - 已下载 ITU 来源文件：Invitation letter request form​
+- [[raw/montreal-information]] - 已下载 ITU 来源文件：Montreal information​
+- [[raw/presentations]] - 已下载 ITU 来源文件：Presentations​
+- [[raw/presentations-4c9626ec]] - 已下载 ITU 来源文件：Presentations​
+- [[raw/fellowship-form-95444018]] - 已下载 ITU 来源文件：Fellowship form​
+- [[raw/information-on-requirements-to-enter-into-canada]] - 已下载 ITU 来源文件：Information on requirements to enter into Canada
+- [[raw/introductory-presentation-on-sg20]] - 已下载 ITU 来源文件：Introductory presentation on SG20​
+- [[raw/2025-01]] - 已下载 ITU 来源文件：2025-01
+- [[raw/2025-07]] - 已下载 ITU 来源文件：2025-07
+- [[raw/2025-10]] - 已下载 ITU 来源文件：2025-10
+- [[raw/2026-03]] - 已下载 ITU 来源文件：2026-03
+- [[raw/2026-05]] - 已下载 ITU 来源文件：2026-05
+- [[raw/fellowship-form-f3b1e2f1]] - 已下载 ITU 来源文件：Fellowship form
+- [[raw/using-zoom-in-tsag]] - 已下载 ITU 来源文件：Using Zoom in TSAG
+- [[raw/d-pref-bb-2021-01-pdf-e]] - 已下载 ITU 来源文件：D-PREF-BB-2021-01-PDF-E
+- [[raw/d-pref-ef-brazil-2025-pdf-e]] - 已下载 ITU 来源文件：D-PREF-EF.BRAZIL-2025-PDF-E
+- [[raw/d-pref-ef-ts-nigeria-2024-pdf-e]] - 已下载 ITU 来源文件：D-PREF-EF.TS_NIGERIA-2024-PDF-E
+- [[raw/d-pref-them-35-2025-pdf-e]] - 已下载 ITU 来源文件：D-PREF-THEM.35-2025-PDF-E
+- [[raw/d-pref-tracker-2026-pdf-e]] - 已下载 ITU 来源文件：D-PREF-TRACKER-2026-PDF-E
+- [[raw/d-str-brazil-2025-pdf-e]] - 已下载 ITU 来源文件：D-STR-BRAZIL-2025-PDF-E
+- [[raw/pd-f]] - 已下载 ITU 来源文件：PD​F
+- [[raw/d-tdc-wtdc-2025-pdf-c]] - 已下载 ITU 来源文件：D-TDC-WTDC-2025-PDF-C
+- [[raw/d-tdc-wtdc-2025-pdf-e]] - 已下载 ITU 来源文件：D-TDC-WTDC-2025-PDF-E
+- [[raw/ebat-2502307-protection-through-online-participation-v9-no-foreword]] - 已下载 ITU 来源文件：eBat-2502307_Protection-Through-Online-Participation-v9-NO-FOREWORD
+- [[raw/digital-transformation-approach]] - 已下载 ITU 来源文件：Digital Transformation Approach
+- [[raw/the-national-strategy-for-connected-schools-in-brazil-case-study]] - 已下载 ITU 来源文件：The-national-strategy-for-connected-schools-in-brazil-case-study
+- [[raw/g20-drr-input-paper-itu]] - 已下载 ITU 来源文件：G20-DRR-input-paper_ITU
+- [[raw/national-emergency-telecommunication-plan-netp-model-framework-for-west-africa]] - 已下载 ITU 来源文件：National emergency telecommunication plan (NETP): Model framework for West Africa​
+- [[raw/english-rem-2021-cis-georgia-web-final-nov-24-pages]] - 已下载 ITU 来源文件：English_REM_2021_CIS-GEORGIA_WEB_final_nov_24_pages
+- [[raw/rem-latam-2022-eng-final]] - 已下载 ITU 来源文件：REM_LATAM_2022_ENG_Final
+- [[raw/gdc-2025-key-highlights]] - 已下载 ITU 来源文件：GDC 2025 Key highlights​
+- [[raw/greening-digital-companies-2025-monitoring-emissions-and-climate-commitments]] - 已下载 ITU 来源文件：Greening Digital Companies 2025: Monitoring emissions and climate commitments
+- [[raw/downloa-d-the-report-s-key-highlights]] - 已下载 ITU 来源文件：Downloa​d the report's key highlights​
+- [[raw/here-ec9f9d94]] - 已下载 ITU 来源文件：here​
+- [[raw/itu-source-882b2069]] - 已下载 ITU 来源文件：​
+- [[raw/do-wnload-the-full-report]] - 已下载 ITU 来源文件：Do​wnload the full report​
+- [[raw/national-e-waste-management-strategy-for-botswana]] - 已下载 ITU 来源文件：National E-waste Management Strategy for Botswana​
+- [[raw/d-inno-malta-2025-pdf-e]] - 已下载 ITU 来源文件：D-INNO-MALTA-2025-PDF-E
+- [[raw/itu-ericsson-white-paper-bridging-the-digital-divide-cpp]] - 已下载 ITU 来源文件：ITU-Ericsson-White-paper-Bridging-the-digital-divide-CPP
+- [[raw/concept-note-and-agenda]] - 已下载 ITU 来源文件：Concept Note and Agenda
+- [[raw/e-government-systems-for-agriculture-sector-in-albania-in-the-context-of-eu-pre-accession-requirements]] - 已下载 ITU 来源文件：E-Government Systems for Agriculture Sector in Albania in the Context of EU Pre-Accession Requirements
+- [[raw/clean-closing-rural-connectivity-gap-policy-paper-june-2025]] - 已下载 ITU 来源文件：Clean_Closing-Rural-Connectivity-Gap-Policy-Paper-_June-2025
+- [[raw/d-gen-global-rep-2026-pdf-e]] - 已下载 ITU 来源文件：D-GEN-GLOBAL_REP-2026-PDF-E
+- [[raw/d-gen-indonesia-2026-pdf-e]] - 已下载 ITU 来源文件：D-GEN-INDONESIA-2026-PDF-E
+- [[raw/d-gen-netp-2026-pdf-e]] - 已下载 ITU 来源文件：D-GEN-NETP-2026-PDF-E
+- [[raw/d-ind-ict-mdd-2022-pdf-e]] - 已下载 ITU 来源文件：D-IND-ICT_MDD-2022-PDF-E
+- [[raw/d-ind-ict-mdd-2023-1-pdf-e]] - 已下载 ITU 来源文件：D-IND-ICT_MDD-2023-1-PDF-E
+- [[raw/d-ind-ict-mdd-2023-2-r1-pdf-e]] - 已下载 ITU 来源文件：D-IND-ICT_MDD-2023-2-R1-PDF-E
+- [[raw/d-ind-ict-mdd-2024-3-pdf-e]] - 已下载 ITU 来源文件：D-IND-ICT_MDD-2024-3-PDF-E
+- [[raw/d-pref-brazil-2026-pdf-e]] - 已下载 ITU 来源文件：D-PREF-BRAZIL-2026-PDF-E
+- [[raw/d-pref-gems-2026-pdf-e]] - 已下载 ITU 来源文件：D-PREF-GEMS-2026-PDF-E
+- [[raw/d-str-cyb-pop-2026-pdf-c]] - 已下载 ITU 来源文件：D-STR-CYB_POP-2026-PDF-C
+- [[raw/d-str-cyb-pop-2026-pdf-e]] - 已下载 ITU 来源文件：D-STR-CYB_POP-2026-PDF-E
+- [[raw/official-announcement]] - 已下载 ITU 来源文件：Official Announcement
+- [[raw/s-conf-cl-2024-pdf-c]] - 已下载 ITU 来源文件：S-CONF-CL-2024-PDF-C
+- [[raw/s-conf-cl-2024-pdf-e]] - 已下载 ITU 来源文件：S-CONF-CL-2024-PDF-E
+- [[raw/s-conf-plen-2022-pdf-c]] - 已下载 ITU 来源文件：S-CONF-PLEN-2022-PDF-C
+- [[raw/s-conf-plen-2022-pdf-e]] - 已下载 ITU 来源文件：S-CONF-PLEN-2022-PDF-E
+- [[raw/t-tut-smartcity-2019-2-pdf-e]] - 已下载 ITU 来源文件：T-TUT-SMARTCITY-2019-2-PDF-E
+- [[raw/433330e]] - 已下载 ITU 来源文件：433330E
+- [[raw/itu-constitution-relevant-provisions-pdf]] - 已下载 ITU 来源文件：ITU Constitution Relevant Provisions .pdf
+- [[raw/itu-radio-regulations-relevant-provisions-pdf]] - 已下载 ITU 来源文件：ITU Radio Regulations Relevant Provisions .pdf
+- [[raw/itu-icao-imo-joint-statement-on-protecting-rnss-pdf]] - 已下载 ITU 来源文件：ITU-ICAO-IMO Joint Statement on Protecting RNSS .pdf
+- [[raw/r-hdb-52-2026-msw-e]] - 已下载 ITU 来源文件：R-HDB-52-2026-MSW-E
+- [[raw/r-reg-rop-2025-pdf-c]] - 已下载 ITU 来源文件：R-REG-ROP-2025-PDF-C
+- [[raw/r-reg-rop-2025-pdf-e]] - 已下载 ITU 来源文件：R-REG-ROP-2025-PDF-E
+- [[raw/r-reg-rop-2025-r1-pdf-c]] - 已下载 ITU 来源文件：R-REG-ROP-2025-R1-PDF-C
+- [[raw/r-reg-rop-2025-r1-pdf-e]] - 已下载 ITU 来源文件：R-REG-ROP-2025-R1-PDF-E
+- [[raw/r-reg-rop-2025-u1-pdf-c]] - 已下载 ITU 来源文件：R-REG-ROP-2025-U1-PDF-C
+- [[raw/r-reg-rop-2025-u1-pdf-e]] - 已下载 ITU 来源文件：R-REG-ROP-2025-U1-PDF-E
+- [[raw/resolution-68-rev-new-delhi-2024]] - 已下载 ITU 来源文件：Resolution 68 (Rev. New Delhi 2024)​
+
+## 实体
+
+## 概念
+
+- [[concepts/brific-space-services]] - BR IFIC 空间业务发布机制和相关在线数据库入口
+- [[concepts/bss-sound-spectrum-management]] - ITU-R BO Series 中 BSS (sound) 频谱/轨道效率与数字声音广播背景
+- [[concepts/space-networks-regulatory-hub]] - ITU-R 空间网络监管信息、工具和报告的集中入口
+
+## 比较
+
+## 查询

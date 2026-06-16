@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.itu-llm-wiki.daily-update</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>-lc</string>
+    <string>cd /Users/fish/itu-llm-wiki &amp;&amp; WIKI_PATH=/Users/fish/itu-llm-wiki PYTHON_BIN=/Users/fish/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 tools/itu_daily_update.sh --profile daily-light --trace-pages --process</string>
+  </array>
+
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>9</integer>
+    <key>Minute</key>
+    <integer>30</integer>
+  </dict>
+
+  <key>StandardOutPath</key>
+  <string>/Users/fish/itu-llm-wiki/logs/launchd/itu-daily-update.out.log</string>
+
+  <key>StandardErrorPath</key>
+  <string>/Users/fish/itu-llm-wiki/logs/launchd/itu-daily-update.err.log</string>
+
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>
